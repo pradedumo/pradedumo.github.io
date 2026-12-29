@@ -1,50 +1,67 @@
-// Minimal dependency-free static server for the Playwright suite.
-// (python3 -m http.server resets connections under Chrome's parallel bursts.)
-const http = require("http");
-const fs = require("fs");
-const path = require("path");
-
+// Loopback preview with byte ranges for Safari media playback.
+const http = require("node:http"),
+  fs = require("node:fs"),
+  path = require("node:path");
 const root = path.resolve(__dirname, "..");
-const port = Number(process.argv[2] || 4173);
-
 const types = {
-  ".html": "text/html; charset=utf-8",
-  ".css": "text/css; charset=utf-8",
-  ".js": "text/javascript; charset=utf-8",
-  ".json": "application/json",
-  ".png": "image/png",
-  ".jpg": "image/jpeg",
-  ".webp": "image/webp",
-  ".woff2": "font/woff2",
-  ".pdf": "application/pdf",
-  ".svg": "image/svg+xml",
-  ".txt": "text/plain; charset=utf-8",
-  ".xml": "application/xml",
+  html: "text/html; charset=utf-8",
+  css: "text/css",
+  js: "text/javascript",
+  pdf: "application/pdf",
+  jpg: "image/jpeg",
+  webp: "image/webp",
+  png: "image/png",
+  mp4: "video/mp4",
+  vtt: "text/vtt",
+  zip: "application/zip",
+  xml: "application/xml",
+  txt: "text/plain",
+  svg: "image/svg+xml",
 };
-
 http
   .createServer((req, res) => {
-    const urlPath = decodeURIComponent(new URL(req.url, "http://x").pathname);
-    let file = path.join(
-      root,
-      urlPath.endsWith("/") ? urlPath + "index.html" : urlPath,
-    );
-    if (!file.startsWith(root)) {
-      res.writeHead(403).end();
-      return;
+    let url;
+    try {
+      url = decodeURIComponent(new URL(req.url, "http://localhost").pathname);
+    } catch {
+      return res.writeHead(400).end();
     }
+    const file = path.resolve(
+      root,
+      "." + url + (url.endsWith("/") ? "index.html" : ""),
+    );
+    const type = types[path.extname(file).slice(1)];
+    if (
+      !type ||
+      !file.startsWith(root + path.sep) ||
+      url.includes("/.") ||
+      url.startsWith("/tests/")
+    )
+      return res.writeHead(404).end();
     fs.stat(file, (err, stat) => {
-      if (err || !stat.isFile()) {
-        res.writeHead(404, { "content-type": "text/plain" }).end("Not found");
-        return;
-      }
-      res.writeHead(200, {
-        "content-type": types[path.extname(file)] || "application/octet-stream",
-        "content-length": stat.size,
+      if (err || !stat.isFile()) return res.writeHead(404).end();
+      const size = stat.size,
+        range = /^bytes=(\d+)-(\d*)$/.exec(req.headers.range || "");
+      const start = range ? Number(range[1]) : 0,
+        end =
+          range && range[2] ? Math.min(Number(range[2]), size - 1) : size - 1;
+      if (start > end)
+        return res.writeHead(416, { "Content-Range": "bytes */" + size }).end();
+      if (range)
+        res.setHeader(
+          "Content-Range",
+          "bytes " + start + "-" + end + "/" + size,
+        );
+      res.writeHead(range ? 206 : 200, {
+        "Accept-Ranges": "bytes",
+        "Content-Length": end - start + 1,
+        "Content-Type": type,
       });
-      fs.createReadStream(file).pipe(res);
+      if (req.method === "HEAD") return res.end();
+      const stream = fs.createReadStream(file, { start, end });
+      res.on("close", () => stream.destroy());
+      stream.on("error", () => res.destroy());
+      stream.pipe(res);
     });
   })
-  .listen(port, "127.0.0.1", () =>
-    console.log(`static server on http://127.0.0.1:${port}`),
-  );
+  .listen(Number(process.argv[2] || 4173), "127.0.0.1");

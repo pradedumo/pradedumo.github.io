@@ -1,2516 +1,1658 @@
 <!doctype html>
-
-<html lang="en">
+<html lang="en" data-focus="general" data-sheet="mix" class="stack">
   <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width,initial-scale=1.0" name="viewport" />
     <meta
-      content="Paul Ryan Dedumo (Ryan): QA engineer with 10+ years testing software, plus AI video creation and sales research. Remote from the Philippines."
+      name="viewport"
+      content="width=device-width, initial-scale=1, interactive-widget=resizes-content"
+    />
+    <title>QA Engineer &amp; AI Video Creator | Paul Ryan Dedumo</title>
+    <meta
       name="description"
+      content="10+ years testing software. Now bringing the same attention to detail to AI video and UGC ads."
     />
-    <meta content="#f7f4ee" name="theme-color" />
-    <title>
-      Paul Ryan Dedumo — QA Engineer · AI Video Creator · Sales Research
-    </title>
-    <link href="https://pradedumo.github.io/" rel="canonical" />
-
-    <meta content="Paul Ryan Dedumo" name="author" />
-    <meta content="index, follow" name="robots" />
-
-    <meta content="website" property="og:type" />
-    <meta content="https://pradedumo.github.io/" property="og:url" />
-    <meta content="Paul Ryan Dedumo" property="og:site_name" />
+    <link rel="canonical" href="https://pradedumo.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pradedumo.github.io/" />
     <meta
-      content="Paul Ryan Dedumo — QA Engineer · AI Video Creator · Sales Research"
       property="og:title"
+      content="QA Engineer &amp; AI Video Creator | Paul Ryan Dedumo"
     />
     <meta
-      content="Paul Ryan Dedumo (Ryan): QA engineer with 10+ years testing software, plus AI video creation and sales research. Remote from the Philippines."
       property="og:description"
+      content="10+ years testing software. Now bringing the same attention to detail to AI video and UGC ads."
     />
     <meta
-      content="https://pradedumo.github.io/assets/images/og-cover.png"
       property="og:image"
+      content="https://pradedumo.github.io/media/share-general.jpg"
     />
-    <meta content="1200" property="og:image:width" />
-    <meta content="630" property="og:image:height" />
-    <meta content="image/png" property="og:image:type" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta
-      content="Paul Ryan Dedumo — QA Engineer, AI Video Creator, Sales Research"
       property="og:image:alt"
+      content="QA Engineer &amp; AI Video Creator | Paul Ryan Dedumo"
     />
-
-    <meta content="summary_large_image" name="twitter:card" />
-    <meta
-      content="Paul Ryan Dedumo — QA Engineer · AI Video Creator · Sales Research"
-      name="twitter:title"
-    />
-    <meta
-      content="Paul Ryan Dedumo (Ryan): QA engineer with 10+ years testing software, plus AI video creation and sales research. Remote from the Philippines."
-      name="twitter:description"
-    />
-    <meta
-      content="https://pradedumo.github.io/assets/images/og-cover.png"
-      name="twitter:image"
-    />
-    <meta
-      content="Paul Ryan Dedumo — QA Engineer, AI Video Creator, Sales Research"
-      name="twitter:image:alt"
-    />
-
-    <link href="assets/images/favicon.png" rel="icon" type="image/png" />
-    <link href="assets/images/favicon.png" rel="apple-touch-icon" />
-    <script>
-      document.documentElement.classList.add("js");
-    </script>
-    <link href="css/styles.css" rel="stylesheet" />
+    <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Paul Ryan Dedumo",
-        "alternateName": "Ryan Dedumo",
         "url": "https://pradedumo.github.io/",
-        "image": "https://pradedumo.github.io/assets/images/og-cover.png",
-        "jobTitle": ["QA Engineer", "AI Video Creator", "Sales Researcher"],
-        "email": "mailto:pauldedumo@gmail.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Calamba",
-          "addressRegion": "Laguna",
-          "addressCountry": "PH"
-        },
-        "alumniOf": "University of San Carlos",
+        "image": "https://pradedumo.github.io/media/hero-portrait.webp",
+        "jobTitle": ["QA Engineer", "AI Video Creator"],
         "sameAs": [
           "https://www.linkedin.com/in/ryandedumo/",
           "https://github.com/pradedumo"
         ]
       }
     </script>
+    <script>
+      const audience = new URLSearchParams(location.search).get("focus");
+      if (["qa", "creative"].includes(audience))
+        location.replace(audience + "/" + location.hash);
+    </script>
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="media/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      media="print"
+      onload="this.onload=null;this.media='all'"
+      href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:opsz,wght@9..40,300..700&display=swap"
+    />
+    <noscript
+      ><link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:opsz,wght@9..40,300..700&display=swap"
+    /></noscript>
+    <link rel="stylesheet" href="walls.css" />
+    <link rel="stylesheet" href="page.css" />
+    <link
+      rel="preload"
+      as="image"
+      href="media/mix-preview.jpg"
+      media="(max-width: 820px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="media/mix.jpg"
+      media="(min-width: 821px)"
+      fetchpriority="low"
+    />
+    <script>
+      document.documentElement.className = matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches
+        ? "js stack"
+        : "js";
+    </script>
   </head>
   <body>
-    <div class="nav-holder">
-      <div class="nav-pill" id="navPill">
-        <a class="brand brand-with-mark" href="#home">
-          <img
-            alt="PRD Baybayin-inspired monogram"
-            class="brand-mark"
-            height="192"
-            src="assets/images/nav-logo-mark.png"
-            width="192"
-          />
-          <span>PRD</span>
-        </a>
-        <nav class="nav-links" id="mobileNavLinks">
-          <a href="#about">About</a><a href="#work">Work</a
-          ><a href="#video">AI Video</a><a href="#testimonials">Testimonials</a
-          ><a href="#experience">Experience</a><a href="#contact">Contact</a>
-        </nav>
-        <a class="nav-cta" href="mailto:pauldedumo@gmail.com">Let's Talk ↗</a
-        ><button
-          aria-controls="mobileNavLinks"
-          aria-expanded="false"
-          aria-label="Open navigation"
-          class="nav-toggle"
-          id="navToggle"
-        ></button>
+    <canvas id="gl" aria-hidden="true"></canvas>
+
+    <nav class="dock" aria-label="Page">
+      <a class="dk dk-logo" href="#top" aria-label="Back to the top"
+        ><i class="mark"></i></a
+      ><i class="neck"></i>
+      <div class="dk dk-links">
+        <a href="#work">Work</a><a href="#video">Video</a
+        ><a href="#experience">Experience</a>
       </div>
-    </div>
-    <header class="hero hero-v12" id="home">
-      <div class="hero-v12-bg hero-v12-circle c1"></div>
-      <div class="hero-v12-bg hero-v12-circle c2"></div>
-      <div class="hero-v12-bg hero-v12-dots"></div>
-      <div class="hero-v12-bg hero-v12-plant left"></div>
-      <div class="hero-v12-bg hero-v12-plant right"></div>
-      <div class="hero-v12-wrap">
-        <!-- LEFT CONTENT -->
-        <section class="hero-v12-copy">
-          <div class="eyebrow hero-in">Multi-skilled remote professional</div>
-          <h1 class="hero-in hero-v12-title">
-            I test software for a living, and bring the
-            <span class="hero-accent">same discipline</span> to AI video and
-            lead research.
-          </h1>
-          <p class="hero-copy hero-in hero-v12-intro">
-            QA Engineer, AI Video Creator, and Sales Researcher combining
-            technical precision, creative execution, and clear communication.
-          </p>
-          <div class="hero-actions hero-in hero-v12-actions">
-            <a class="btn btn-primary" href="#work">View Portfolio →</a>
-            <details class="resume-download resume-download-hero">
-              <summary class="btn resume-summary">
-                <span class="resume-download-icon">↓</span>
-                Download Résumé
-                <span class="resume-chevron">⌄</span>
-              </summary>
-              <div class="resume-menu-panel">
-                <div class="resume-menu-label">Choose a version</div>
-                <a
-                  download="Paul_Dedumo_QA_Resume_ATS.pdf"
-                  href="assets/documents/paul-dedumo-qa-resume.pdf"
-                >
-                  <span class="resume-option-icon qa">✓</span>
-                  <span>
-                    <strong>QA Engineer</strong>
-                    <small>Software Testing · Automation</small>
-                  </span>
-                  <b>PDF</b>
-                </a>
-                <a
-                  download="Paul_Dedumo_Sales_Research_Resume_ATS.pdf"
-                  href="assets/documents/paul-dedumo-sales-research-resume.pdf"
-                >
-                  <span class="resume-option-icon sales">↗</span>
-                  <span>
-                    <strong>Sales Research</strong>
-                    <small>Lead Generation · Prospect Research</small>
-                  </span>
-                  <b>PDF</b>
-                </a>
-              </div>
-            </details>
-            <a class="btn hero-v12-outline" href="mailto:pauldedumo@gmail.com"
-              >✉ Let's Connect</a
-            >
-          </div>
-          <div class="hero-v12-identity hero-in">
-            <h2>Paul Ryan Dedumo<span class="goes-by">Goes by Ryan</span></h2>
-            <p>
-              QA Engineer <span>•</span> AI Video Creator <span>•</span> Sales
-              Research
-            </p>
-            <div class="hero-v12-signature">
-              <i></i><em>Same drive. More possibilities.</em>
-            </div>
-          </div>
-          <div class="hero-v12-stats hero-in">
-            <div><small>QA focus</small><strong>Quality</strong></div>
-            <div><small>Creative focus</small><strong>Video</strong></div>
-            <div><small>Growth focus</small><strong>Research</strong></div>
-          </div>
-        </section>
-        <!-- CENTER PORTRAIT: STATIC -->
-        <section class="hero-v12-person hero-in">
-          <div class="hero-v12-person-glow"></div>
-          <picture>
-            <source
-              srcset="assets/images/hero-portrait.webp"
-              type="image/webp"
-            />
-            <img
-              alt="Paul Ryan Dedumo"
-              class="hero-v12-person-img"
-              decoding="async"
-              fetchpriority="high"
-              height="1350"
-              src="assets/images/hero-portrait.png"
-              width="900"
-            />
-          </picture>
-        </section>
-        <section class="hero-v12-mobile-intro hero-in">
-          <div class="hero-v12-mobile-eyebrow">
-            Multi-skilled remote professional
-          </div>
-          <h2 class="hero-v12-mobile-name">
-            Paul Ryan Dedumo<span class="goes-by">Goes by Ryan</span>
-          </h2>
-          <p class="hero-v12-mobile-roles">
-            QA Engineer<span>•</span>AI Video Creator<span>•</span>Sales
-            Research
-          </p>
-          <p class="hero-v12-mobile-headline">
-            I test software for a living, and bring the
-            <span class="hero-accent">same discipline</span> to AI video and
-            lead research.
-          </p>
-          <div class="hero-v12-mobile-badges">
-            <span class="hero-v12-mobile-badge qa"><i>✓</i>QA</span
-            ><span class="hero-v12-mobile-badge ai"><i>▶</i>AI Video</span
-            ><span class="hero-v12-mobile-badge sales"
-              ><i>↗</i>Sales Research</span
-            >
-          </div>
-          <div class="hero-v12-mobile-signature">
-            <em>Same drive. More possibilities.</em>
-          </div>
-          <div
-            class="hero-actions hero-in hero-v12-actions hero-v12-mobile-actions"
+      <i class="neck"></i>
+      <a
+        class="dk dk-call"
+        href="mailto:pauldedumo@gmail.com"
+        aria-label="Email Ryan"
+        ><svg width="21" height="18" viewBox="0 0 22 18" aria-hidden="true">
+          <rect x="1" y="1" width="20" height="16" rx="4" fill="#FFD84D" />
+          <path
+            d="m2 4 9 7 9-7"
+            stroke="#17161B"
+            stroke-width="1.6"
+            fill="none"
+          /></svg
+        ><span>Email Ryan</span></a
+      >
+    </nav>
+
+    <main>
+      <section class="hero" id="top">
+        <button
+          type="button"
+          class="motion"
+          hidden
+          aria-label="Pause animated walls"
+          title="Pause animated walls"
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 18 18"
+            fill="currentColor"
+            aria-hidden="true"
           >
-            <a class="btn btn-primary" href="#work">View Portfolio →</a>
-            <details class="resume-download resume-download-hero">
-              <summary class="btn resume-summary">
-                <span class="resume-download-icon">↓</span>
-                Download Résumé
-                <span class="resume-chevron">⌄</span>
-              </summary>
-              <div class="resume-menu-panel">
-                <div class="resume-menu-label">Choose a version</div>
-                <a
-                  download="Paul_Dedumo_QA_Resume_ATS.pdf"
-                  href="assets/documents/paul-dedumo-qa-resume.pdf"
-                >
-                  <span class="resume-option-icon qa">✓</span>
-                  <span>
-                    <strong>QA Engineer</strong>
-                    <small>Software Testing · Automation</small>
-                  </span>
-                  <b>PDF</b>
-                </a>
-                <a
-                  download="Paul_Dedumo_Sales_Research_Resume_ATS.pdf"
-                  href="assets/documents/paul-dedumo-sales-research-resume.pdf"
-                >
-                  <span class="resume-option-icon sales">↗</span>
-                  <span>
-                    <strong>Sales Research</strong>
-                    <small>Lead Generation · Prospect Research</small>
-                  </span>
-                  <b>PDF</b>
-                </a>
-              </div>
-            </details>
-            <a class="btn hero-v12-outline" href="mailto:pauldedumo@gmail.com"
-              >✉ Let's Connect</a
-            >
+            <path d="M4 3h3v12H4zM11 3h3v12h-3z" />
+          </svg>
+        </button>
+        <div class="in">
+          <span class="logo"
+            ><i
+              class="mark"
+              role="img"
+              aria-label="Paul Ryan Dedumo's monogram"
+            ></i
+          ></span>
+          <div class="who">
+            <p class="name">Paul Ryan Dedumo</p>
+            <p class="open"><i></i>Open to remote work</p>
           </div>
-        </section>
-        <!-- RIGHT KPI CARDS: THESE MOVE, NOT THE PORTRAIT -->
-        <aside class="hero-v12-kpis hero-in">
-          <article class="hero-v12-kpi qa">
-            <div class="hero-v12-kpi-top simple">
-              <div class="hero-v12-icon blue">✓</div>
-              <div class="hero-v12-kpi-title">
-                <h3>QA / Software Testing</h3>
-                <p>Quality from requirement to release.</p>
-              </div>
-            </div>
-            <div class="hero-v12-qa-body qa-capability-body">
-              <div class="qa-capability-flow">
-                <div><span>01</span><strong>Plan</strong></div>
-                <i>→</i>
-                <div><span>02</span><strong>Test</strong></div>
-                <i>→</i>
-                <div><span>03</span><strong>Validate</strong></div>
-                <i>→</i>
-                <div><span>04</span><strong>Release</strong></div>
-              </div>
-              <div class="qa-capability-focus">
-                <span>Test Planning</span>
-                <span>Regression Testing</span>
-                <span>API Validation</span>
-                <span>Automation</span>
-              </div>
-            </div>
-          </article>
-          <article class="hero-v12-kpi ai">
-            <div class="hero-v12-kpi-top simple">
-              <div class="hero-v12-icon violet">▶</div>
-              <div class="hero-v12-kpi-title">
-                <h3>AI Video Creation</h3>
-                <p>Research to publish-ready short-form.</p>
-              </div>
-            </div>
-            <div class="hero-v12-ai-body">
-              <div class="hero-v12-ai-preview">
-                <div class="hero-v12-ai-copy">TURN IDEAS<br />INTO IMPACT</div>
-                <div class="hero-v12-monitor">
-                  <div class="hero-v12-monitor-screen"></div>
-                  <div class="hero-v12-play">▶</div>
-                </div>
-                <div class="hero-v12-desk"></div>
-              </div>
-              <ul class="hero-v12-checks">
-                <li>Scripting</li>
-                <li>AI Generation</li>
-                <li>Editing</li>
-                <li>Publishing</li>
-              </ul>
-            </div>
-          </article>
-          <article class="hero-v12-kpi sales">
-            <div class="hero-v12-kpi-top simple">
-              <div class="hero-v12-icon green">↗</div>
-              <div class="hero-v12-kpi-title">
-                <h3>Sales Research</h3>
-                <p>Finding and qualifying the right opportunities.</p>
-              </div>
-            </div>
-            <div class="hero-v12-sales-body sales-capability-body">
-              <div class="sales-capability-flow">
-                <div><span>01</span><strong>Research</strong></div>
-                <i>→</i>
-                <div><span>02</span><strong>Match</strong></div>
-                <i>→</i>
-                <div><span>03</span><strong>Qualify</strong></div>
-              </div>
-              <div class="sales-capability-focus">
-                <span>Prospect Research</span>
-                <span>ICP Matching</span>
-                <span>Lead Qualification</span>
-                <span>Outreach Prep</span>
-              </div>
-            </div>
-          </article>
-        </aside>
-        <div class="hero-v12-corner-note hero-in">
-          <em>People,<br />Products,<br />Progress</em>
-          <span></span>
-        </div>
-      </div>
-    </header>
-    <section class="section about-section" id="about">
-      <div class="wrap about-wrap">
-        <div class="about-top">
-          <div class="about-heading reveal">
-            <div class="eyebrow">About</div>
-            <h2>
-              I work across quality,<br /><span>creativity</span>, and<br />communication.
-            </h2>
-          </div>
-          <div class="about-copy reveal">
-            <p>
-              My foundation is
-              <strong>quality engineering and software testing</strong> —
-              automation, embedded systems, troubleshooting, and data-driven
-              validation. That discipline shapes how I work: understand the
-              problem, validate the details, and deliver with purpose.
-            </p>
-            <p>
-              I apply the same mindset to <strong>AI video creation</strong> and
-              <strong>sales research</strong> — from short-form scripting and
-              editing to prospect research, ICP matching, lead qualification,
-              and outreach preparation.
-            </p>
-          </div>
-        </div>
-        <div class="about-capabilities reveal">
-          <article class="about-capability">
-            <span class="about-number">01</span>
-            <div class="about-icon qa-icon">✓</div>
-            <h3>Quality</h3>
-            <p>
-              QA, automation, API validation, and systematic problem-solving.
-            </p>
-            <div class="about-tags">
-              <span>Python</span><span>PyTest</span><span>ECU-TEST</span
-              ><span>Postman</span>
-            </div>
-          </article>
-          <article class="about-capability">
-            <span class="about-number">02</span>
-            <div class="about-icon creative-icon">▶</div>
-            <h3>Creative</h3>
-            <p>
-              AI-assisted short-form video, scripting, storyboarding, and
-              editing.
-            </p>
-            <div class="about-tags">
-              <span>AI Video</span><span>Storyboards</span><span>Editing</span
-              ><span>Short-form</span>
-            </div>
-          </article>
-          <article class="about-capability">
-            <span class="about-number">03</span>
-            <div class="about-icon sales-icon">↗</div>
-            <h3>Sales Research</h3>
-            <p>
-              Prospect research, ICP matching, lead qualification, and outreach
-              preparation.
-            </p>
-            <div class="about-tags">
-              <span>Research</span><span>ICP</span
-              ><span>Lead Qualification</span><span>Prospecting</span>
-            </div>
-          </article>
-        </div>
-        <div class="about-principle reveal">
-          <span></span>
-          <p>
-            Different disciplines. One approach:
-            <strong>understand, improve, deliver.</strong>
+          <h1><span>QA engineer</span> <span>&amp; AI video creator</span></h1>
+          <p class="since">
+            I’ve spent 10+ years testing software. Today I bring that same
+            discipline to AI video and advertising.
           </p>
-        </div>
-      </div>
-    </section>
-    <section class="section stack-section" id="stack">
-      <div class="wrap stack-wrap">
-        <div class="stack-head">
-          <div class="reveal">
-            <div class="eyebrow">Tools &amp; Tech Stack</div>
-            <h2>Tools I use to<br /><span>build, test, and create.</span></h2>
+
+          <div class="row">
+            <a class="go" href="#work">See QA work</a
+            ><a class="resume" href="#video">Watch ads ↓</a>
           </div>
-          <div class="stack-intro reveal">
+        </div>
+      </section>
+
+      <div class="sheet">
+        <p class="credentials">
+          10+ years in QA · AI video production · Creative testing
+        </p>
+        <section class="work" id="work">
+          <div class="head">
+            <h2>QA case studies</h2>
             <p>
-              Engineering, creative, and research tools I use across QA, content
-              production, and remote collaboration.
+              Try the demo with simulated call data. Choose Dual, then switch to
+              Fixed to see where the hold music belongs.
             </p>
           </div>
-        </div>
-        <div class="stack-grid">
-          <article class="stack-card reveal">
-            <div class="stack-card-top">
-              <span class="stack-index">01</span>
-              <div class="stack-icon stack-icon-qa">✓</div>
-            </div>
-            <h3>QA &amp; Engineering</h3>
-            <p>
-              Testing, automation, APIs, embedded systems, and release
-              workflows.
-            </p>
-            <div class="stack-tags">
-              <span>Python</span>
-              <span>TypeScript</span>
-              <span>JavaScript</span>
-              <span>PyTest</span>
-              <span>Robot Framework</span>
-              <span>Postman</span>
-              <span>REST / JSON</span>
-              <span>JIRA</span>
-              <span>TestRail</span>
-              <span>BrowserStack</span>
-              <span>Jenkins</span>
-              <span>GitHub Actions</span>
-              <span>GitHub</span>
-              <span>Embedded C</span>
-              <span>MATLAB</span>
-              <span>Simulink</span>
-            </div>
-          </article>
-          <article class="stack-card reveal">
-            <div class="stack-card-top">
-              <span class="stack-index">02</span>
-              <div class="stack-icon stack-icon-ai">✦</div>
-            </div>
-            <h3>AI &amp; Creative</h3>
-            <p>
-              AI-assisted scripting, video production, editing, and publishing.
-            </p>
-            <div class="stack-tags">
-              <span>ChatGPT</span>
-              <span>Claude AI</span>
-              <span>CapCut</span>
-              <span>AI Video</span>
-              <span>Prompt Design</span>
-              <span>Storyboarding</span>
-              <span>Scriptwriting</span>
-              <span>Short-form Editing</span>
-            </div>
-          </article>
-          <article class="stack-card reveal">
-            <div class="stack-card-top">
-              <span class="stack-index">03</span>
-              <div class="stack-icon stack-icon-workflow">↗</div>
-            </div>
-            <h3>Research &amp; Workflow</h3>
-            <p>
-              Prospect research, documentation, reporting, and remote
-              collaboration.
-            </p>
-            <div class="stack-tags">
-              <span>Prospect Research</span>
-              <span>ICP Matching</span>
-              <span>Lead Qualification</span>
-              <span>Online Research</span>
-              <span>Confluence</span>
-              <span>Notion</span>
-              <span>Slack</span>
-              <span>Power BI</span>
-              <span>Excel / VBA</span>
-              <span>n8n</span>
-            </div>
-          </article>
-        </div>
-        <div class="stack-bottom reveal">
-          <span></span>
-          <p>Workflow first. Tool second.</p>
-        </div>
-      </div>
-    </section>
-    <section class="section how-i-work-section" id="process">
-      <div class="wrap how-i-work-wrap">
-        <div class="how-i-work-head reveal">
-          <div>
-            <div class="eyebrow">How I Work</div>
-
-            <h2>Different work.<br /><span>Same discipline.</span></h2>
-          </div>
-
-          <p>
-            Whether I’m testing software, creating AI content, or researching
-            prospects, I use the same structured approach: understand the
-            problem, work from evidence, validate the details, and deliver
-            clearly.
-          </p>
-        </div>
-
-        <div class="how-i-work-flow reveal">
-          <article class="how-step">
-            <div class="how-step-number">01</div>
-
-            <div class="how-step-icon">◎</div>
-
-            <div class="how-step-copy">
-              <h3>Understand</h3>
-
+          <article class="case rec" id="rec">
+            <div class="ct">
+              <h3>Where did the hold music go?</h3>
               <p>
-                Clarify the goal, requirements, audience, constraints, and
-                expected outcome before starting the work.
+                A two-person call passed. Then I had a second agent join, leave
+                and rejoin. I tested each recording mode with and without file
+                splitting.
               </p>
-            </div>
-          </article>
-
-          <div class="how-step-connector">→</div>
-
-          <article class="how-step">
-            <div class="how-step-number">02</div>
-
-            <div class="how-step-icon">⌕</div>
-
-            <div class="how-step-copy">
-              <h3>Research / Test</h3>
-
               <p>
-                Gather evidence, explore scenarios, investigate edge cases, and
-                challenge assumptions.
+                In mono, the music disappeared. In dual, it landed on the wrong
+                channel. I replayed both scenarios after the fixes and confirmed
+                the music was present on the correct channel.
               </p>
+              <p><small>Call recordings · Regression testing</small></p>
             </div>
-          </article>
-
-          <div class="how-step-connector">→</div>
-
-          <article class="how-step">
-            <div class="how-step-number">03</div>
-
-            <div class="how-step-icon">✦</div>
-
-            <div class="how-step-copy">
-              <h3>Build</h3>
-
-              <p>
-                Create the test, automation, content, workflow, or research
-                output needed to solve the problem.
-              </p>
-            </div>
-          </article>
-
-          <div class="how-step-connector">→</div>
-
-          <article class="how-step">
-            <div class="how-step-number">04</div>
-
-            <div class="how-step-icon">✓</div>
-
-            <div class="how-step-copy">
-              <h3>Validate</h3>
-
-              <p>
-                Check quality, behavior, accuracy, consistency, and whether the
-                result actually meets the intended goal.
-              </p>
-            </div>
-          </article>
-
-          <div class="how-step-connector">→</div>
-
-          <article class="how-step">
-            <div class="how-step-number">05</div>
-
-            <div class="how-step-icon">↗</div>
-
-            <div class="how-step-copy">
-              <h3>Deliver</h3>
-
-              <p>
-                Package the work clearly, communicate the result, and improve it
-                through feedback when needed.
-              </p>
-            </div>
-          </article>
-        </div>
-
-        <div class="how-i-work-context reveal">
-          <div>
-            <small>QA</small>
-            <span>Requirements → Scenarios → Test → Validate → Release</span>
-          </div>
-
-          <div>
-            <small>AI Creative</small>
-            <span>Research → Concept → Generate → QC → Publish</span>
-          </div>
-
-          <div>
-            <small>Sales Research</small>
-            <span>ICP → Research → Qualify → Validate → Outreach Ready</span>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="section work work-v25" id="work">
-      <div class="wrap connoisseur-shell work-v25-shell">
-        <div class="work-intro reveal">
-          <div class="eyebrow">Selected work</div>
-          <p>
-            Real QA case studies, published affiliate reels, and a structured
-            sales-research workflow.
-          </p>
-        </div>
-        <div class="connoisseur-stage work-v25-stage">
-          <div class="work-menu reveal">
-            <button class="work-option active" data-work="0">
-              <span class="num">01</span>
-              <span class="label">QA &amp;<br />Engineering</span>
-              <span class="mini"
-                >Functional testing, defect investigation, regression, and
-                automation.</span
-              >
-            </button>
-            <button class="work-option" data-work="1">
-              <span class="num">02</span>
-              <span class="label">AI Video<br />Creation</span>
-              <span class="mini"
-                >Research, scripting, AI generation, editing, and
-                publishing.</span
-              >
-            </button>
-            <button class="work-option" data-work="2">
-              <span class="num">03</span>
-              <span class="label">Sales<br />Research</span>
-              <span class="mini"
-                >Prospect research, ICP matching, lead qualification, and
-                outreach prep.</span
-              >
-            </button>
-          </div>
-          <div aria-live="polite" class="work-visual-wrap reveal">
-            <!-- 01 QA / INTEGRATED WORKFLOW -->
-            <article
-              aria-label="Real QA and Engineering case studies"
-              class="work-scene qa-scene qa-case-scene active"
-              data-scene="0"
-            >
-              <div class="qa-case-board">
-                <div class="qa-case-board-head">
-                  <div>
-                    <small>Real project experience</small>
-                    <h4>QA case studies</h4>
-                  </div>
-                  <span>Functional · Investigation · Automation</span>
-                </div>
-
-                <div class="qa-case-carousel" id="qaCaseCarousel">
-                  <div class="qa-case-carousel-track" id="qaCaseCarouselTrack">
-                    <div class="qa-case-slide" data-slide-index="0">
-                      <!-- CASE 01 — CALL RECORDING -->
-                      <article class="qa-case qa-case-featured">
-                        <div class="qa-case-index">01</div>
-
-                        <div class="qa-case-content">
-                          <div class="qa-case-meta">
-                            <span>Functional / Regression QA</span>
-                          </div>
-
-                          <h5>Mono / Dual Call Recording Validation</h5>
-
-                          <p class="qa-case-intro">
-                            Validated and regression-tested call-recording
-                            behavior across channel mode, segmentation settings,
-                            participant transitions, and hold scenarios.
-                          </p>
-
-                          <div class="qa-case-columns">
-                            <div>
-                              <small>Challenge</small>
-                              <p>
-                                Recording output depended on multiple settings
-                                and live call events. A simple two-party call
-                                could pass while join, leave, rejoin,
-                                segmentation, or hold scenarios exposed
-                                different issues.
-                              </p>
-                            </div>
-
-                            <div>
-                              <small>Approach</small>
-                              <p>
-                                Built controlled call flows and compared
-                                generated recordings against expected segment
-                                count, participant timelines, audio capture, and
-                                channel behavior.
-                              </p>
-                            </div>
-
-                            <div>
-                              <small>Outcome</small>
-                              <p>
-                                Created reproducible scenarios that helped
-                                isolate recording inconsistencies and verify
-                                fixes through regression.
-                              </p>
-                            </div>
-                          </div>
-
-                          <div class="qa-case-role">
-                            <small>My role</small>
-
-                            <div>
-                              <span>Scenario Design</span>
-                              <span>Functional QA</span>
-                              <span>Regression Testing</span>
-                              <span>Audio Validation</span>
-                              <span>Defect Investigation</span>
-                            </div>
-                          </div>
-
-                          <button
-                            class="qa-case-expand"
-                            data-qa-case-detail="qaCaseDetail01"
-                            data-qa-case-title="Mono / Dual Call Recording Validation"
-                            type="button"
-                          >
-                            View full case study →
-                          </button>
-
-                          <template id="qaCaseDetail01">
-                            <!-- TEST DIMENSIONS -->
-                            <div class="qa-recording-matrix">
-                              <div class="qa-recording-dimension">
-                                <small>Channel</small>
-                                <div>
-                                  <span>Mono</span>
-                                  <span>Dual</span>
-                                </div>
-                              </div>
-
-                              <div class="qa-recording-dimension">
-                                <small>Segmentation</small>
-                                <div>
-                                  <span>ON</span>
-                                  <span>OFF</span>
-                                </div>
-                              </div>
-
-                              <div class="qa-recording-dimension">
-                                <small>Participant Events</small>
-                                <div>
-                                  <span>Join</span>
-                                  <span>Leave</span>
-                                  <span>Rejoin</span>
-                                </div>
-                              </div>
-
-                              <div class="qa-recording-dimension">
-                                <small>Audio Validation</small>
-                                <div>
-                                  <span>Hold Music</span>
-                                  <span>Channel Output</span>
-                                </div>
-                              </div>
-                            </div>
-
-                            <!-- SEGMENTATION RULE -->
-                            <div class="qa-recording-rule">
-                              <div class="qa-recording-rule-head">
-                                <small>Segmentation behavior</small>
-                                <strong
-                                  >Same expected behavior in Mono and
-                                  Dual</strong
-                                >
-                              </div>
-
-                              <div class="qa-segment-flow">
-                                <div class="qa-segment-option">
-                                  <span class="qa-setting">SEGMENT ON</span>
-
-                                  <div class="qa-flow-row">
-                                    <div>
-                                      <small>Agent 1 + End User</small>
-                                      <strong>Segment 1</strong>
-                                    </div>
-
-                                    <i>→</i>
-
-                                    <div>
-                                      <small>Agent 2 joins</small>
-                                      <strong>Segment 2</strong>
-                                    </div>
-
-                                    <i>→</i>
-
-                                    <div>
-                                      <small>Agent 2 leaves + rejoins</small>
-                                      <strong>Segment 3</strong>
-                                    </div>
-                                  </div>
-                                </div>
-
-                                <div class="qa-segment-option">
-                                  <span class="qa-setting">SEGMENT OFF</span>
-
-                                  <div class="qa-single-recording">
-                                    <div>
-                                      <small>Agent participation changes</small>
-                                      <strong>Join · Leave · Rejoin</strong>
-                                    </div>
-
-                                    <i>→</i>
-
-                                    <div>
-                                      <small>Recording output</small>
-                                      <strong>1 complete recording</strong>
-                                    </div>
-                                  </div>
-
-                                  <p>
-                                    Audio reflects the periods when each
-                                    participant was present based on their join
-                                    and leave timestamps.
-                                  </p>
-                                </div>
-                              </div>
-                            </div>
-
-                            <!-- HOLD RULE -->
-                            <div class="qa-hold-grid">
-                              <div class="qa-hold-card mono">
-                                <span>MONO + HOLD</span>
-
-                                <strong>End User hears hold music</strong>
-
-                                <div class="qa-hold-arrow">↓</div>
-
-                                <b>Hold music is NOT recorded</b>
-                              </div>
-
-                              <div class="qa-hold-card dual">
-                                <span>DUAL + HOLD</span>
-
-                                <strong>End User hears hold music</strong>
-
-                                <div class="qa-hold-arrow">↓</div>
-
-                                <b>Hold music IS recorded</b>
-
-                                <small>Recorded on the End User channel</small>
-                              </div>
-                            </div>
-                          </template>
-                        </div>
-                      </article>
-                    </div>
-
-                    <div class="qa-case-slide" data-slide-index="1">
-                      <!-- CASE 02 — DNC -->
-                      <article
-                        class="qa-case qa-case-small qa-investigation-case"
-                      >
-                        <div class="qa-case-index">02</div>
-
-                        <div class="qa-case-meta">
-                          <span>Defect Investigation</span>
-                        </div>
-
-                        <h5>DNC Call Blocking Investigation</h5>
-
-                        <p>
-                          Investigated an incoming test call that was not
-                          connecting even though the phone number was not
-                          visible in the DNC UI table.
-                        </p>
-
-                        <div class="qa-case-result">
-                          <small>Outcome</small>
-
-                          <strong>
-                            Provided backend evidence showing that the DNC entry
-                            existed even though the corresponding number was not
-                            visible in the UI.
-                          </strong>
-                        </div>
-
-                        <div class="qa-case-role">
-                          <small>My role</small>
-
-                          <div>
-                            <span>Defect Reproduction</span>
-                            <span>UI Validation</span>
-                            <span>Database Investigation</span>
-                            <span>Data Comparison</span>
-                          </div>
-                        </div>
-
-                        <button
-                          class="qa-case-expand"
-                          data-qa-case-detail="qaCaseDetail02"
-                          data-qa-case-title="DNC Call Blocking Investigation"
-                          type="button"
-                        >
-                          View full case study →
-                        </button>
-
-                        <template id="qaCaseDetail02">
-                          <div class="qa-investigation-flow">
-                            <div>
-                              <small>01</small>
-                              <strong>Incoming Call</strong>
-                              <span>Not connected</span>
-                            </div>
-
-                            <i>↓</i>
-
-                            <div>
-                              <small>02</small>
-                              <strong>DNC UI</strong>
-                              <span>Number not visible</span>
-                            </div>
-
-                            <i>↓</i>
-
-                            <div>
-                              <small>03</small>
-                              <strong>Database</strong>
-                              <span>Hashed entry found</span>
-                            </div>
-                          </div>
-
-                          <div class="qa-mismatch-result">
-                            <span>UI STATE</span>
-                            <strong>≠</strong>
-                            <span>BACKEND STATE</span>
-                          </div>
-                        </template>
-                      </article>
-                    </div>
-
-                    <div class="qa-case-slide" data-slide-index="2">
-                      <!-- CASE 03 — AUTOMATION -->
-                      <article class="qa-case qa-case-small qa-automation-case">
-                        <div class="qa-case-index">03</div>
-
-                        <div class="qa-case-meta">
-                          <span>Test Automation</span>
-                        </div>
-
-                        <h5>TestRail → WebdriverIO + TypeScript</h5>
-
-                        <p>
-                          Reviewed suitable TestRail regression cases and
-                          converted them into automated WebdriverIO tests using
-                          TypeScript while preserving the original test intent
-                          and expected behavior.
-                        </p>
-
-                        <div class="qa-case-result">
-                          <small>Outcome</small>
-
-                          <strong>
-                            Helped move repeatable regression coverage into a
-                            more maintainable automated testing workflow.
-                          </strong>
-                        </div>
-
-                        <div class="qa-case-role">
-                          <small>My role</small>
-
-                          <div>
-                            <span>Test Case Analysis</span>
-                            <span>Automation Development</span>
-                            <span>WebdriverIO</span>
-                            <span>TypeScript</span>
-                            <span>Regression Testing</span>
-                          </div>
-                        </div>
-
-                        <button
-                          class="qa-case-expand"
-                          data-qa-case-detail="qaCaseDetail03"
-                          data-qa-case-title="TestRail → WebdriverIO + TypeScript"
-                          type="button"
-                        >
-                          View full case study →
-                        </button>
-
-                        <template id="qaCaseDetail03">
-                          <div class="qa-automation-flow">
-                            <div>
-                              <span>01</span>
-                              <strong>TestRail</strong>
-                              <small>Review test case</small>
-                            </div>
-
-                            <i>→</i>
-
-                            <div>
-                              <span>02</span>
-                              <strong>Analyze</strong>
-                              <small>Automation candidate</small>
-                            </div>
-
-                            <i>→</i>
-
-                            <div>
-                              <span>03</span>
-                              <strong>WebdriverIO</strong>
-                              <small>Implement test flow</small>
-                            </div>
-
-                            <i>→</i>
-
-                            <div>
-                              <span>04</span>
-                              <strong>TypeScript</strong>
-                              <small>Execute + validate</small>
-                            </div>
-                          </div>
-                        </template>
-                      </article>
-                    </div>
-                  </div>
-
-                  <button
-                    aria-label="Previous case study"
-                    class="qa-case-carousel-arrow prev"
-                    id="qaCasePrev"
-                    type="button"
+            <div class="rv">
+              <div class="sws">
+                <div class="sw" role="radiogroup" aria-label="Channels">
+                  <em>Channels</em
+                  ><label
+                    ><input type="radio" name="ch" id="ch-m" checked /><span
+                      >Mono</span
+                    ></label
+                  ><label
+                    ><input type="radio" name="ch" id="ch-d" /><span
+                      >Dual</span
+                    ></label
                   >
-                    ‹
-                  </button>
-                  <button
-                    aria-label="Next case study"
-                    class="qa-case-carousel-arrow next"
-                    id="qaCaseNext"
-                    type="button"
-                  >
-                    ›
-                  </button>
                 </div>
-
-                <div
-                  aria-label="Case studies"
-                  class="qa-case-carousel-dots"
-                  id="qaCaseCarouselDots"
-                  role="tablist"
+                <div class="sw" role="radiogroup" aria-label="Split">
+                  <em>Split</em
+                  ><label
+                    ><input type="radio" name="sg" id="sg-0" checked /><span
+                      >Off</span
+                    ></label
+                  ><label
+                    ><input type="radio" name="sg" id="sg-1" /><span
+                      >On</span
+                    ></label
+                  >
+                </div>
+                <div class="sw" role="radiogroup" aria-label="Version">
+                  <em>Version</em
+                  ><label
+                    ><input type="radio" name="fx" id="fx-0" checked /><span
+                      >As found</span
+                    ></label
+                  ><label
+                    ><input type="radio" name="fx" id="fx-1" /><span
+                      >Fixed</span
+                    ></label
+                  >
+                </div>
+              </div>
+              <div class="lanes">
+                <p class="ev">
+                  <span>On the call</span
+                  ><i style="--a: 22"><s>Agent 2 </s>joins</i
+                  ><i style="--a: 48"><s>On </s>hold</i
+                  ><i style="--a: 78"><s>Agent 2 </s>back</i>
+                </p>
+                <p>
+                  <span>Caller</span
+                  ><u
+                    ><b class="wave" style="--a: 0; --z: 48"></b
+                    ><b class="wave" style="--a: 64; --z: 100"></b
+                  ></u>
+                </p>
+                <p>
+                  <span>Agent 1</span
+                  ><u
+                    ><b class="wave" style="--a: 0; --z: 48"></b
+                    ><b class="wave" style="--a: 64; --z: 100"></b
+                  ></u>
+                </p>
+                <p>
+                  <span>Agent 2</span
+                  ><u
+                    ><b class="wave" style="--a: 22; --z: 42"></b
+                    ><b class="wave" style="--a: 78; --z: 100"></b
+                  ></u>
+                </p>
+                <p>
+                  <span>Hold music</span
+                  ><u><b class="mus" style="--a: 48; --z: 64"></b></u>
+                </p>
+              </div>
+              <div class="lanes got">
+                <p class="ev">
+                  <span>Recording</span><i class="s0" style="--a: 0">One file</i
+                  ><i class="s1" style="--a: 0">Part 1</i
+                  ><i class="s1" style="--a: 22">Part 2</i
+                  ><i class="s1" style="--a: 78">Part 3</i>
+                </p>
+                <p class="m">
+                  <span>One channel</span
+                  ><u
+                    ><b class="wave" style="--a: 0; --z: 48"></b
+                    ><b class="wave" style="--a: 64; --z: 100"></b
+                    ><b class="gap" style="--a: 48; --z: 64"></b
+                    ><b class="mus" style="--a: 48; --z: 64"></b
+                    ><svg
+                      viewBox="0 0 100 60"
+                      preserveAspectRatio="none"
+                      aria-hidden="true"
+                    >
+                      <path
+                        class="pen"
+                        pathLength="1"
+                        d="M60 2C24-3-6 12 1 34s46 28 72 20 34-34 14-45S46 0 32 5"
+                      /></svg
+                  ></u>
+                </p>
+                <p class="d ag">
+                  <span>Agent side</span
+                  ><u
+                    ><b class="wave" style="--a: 0; --z: 48"></b
+                    ><b class="wave" style="--a: 64; --z: 100"></b
+                    ><b class="mus" style="--a: 48; --z: 64"></b
+                    ><svg
+                      viewBox="0 0 100 60"
+                      preserveAspectRatio="none"
+                      aria-hidden="true"
+                    >
+                      <path
+                        class="pen"
+                        pathLength="1"
+                        d="M60 2C24-3-6 12 1 34s46 28 72 20 34-34 14-45S46 0 32 5"
+                      /></svg
+                  ></u>
+                </p>
+                <p class="d ca">
+                  <span>Caller side</span
+                  ><u
+                    ><b class="wave" style="--a: 0; --z: 48"></b
+                    ><b class="wave" style="--a: 64; --z: 100"></b
+                    ><b class="gap" style="--a: 48; --z: 64"></b
+                    ><b class="mus" style="--a: 48; --z: 64"></b
+                  ></u>
+                </p>
+              </div>
+              <p class="res" aria-live="polite">
+                <span class="m0"
+                  >The caller heard music. The mono recording lost it.</span
+                ><span class="d0"
+                  >The agent channel captured the music. It belongs on the
+                  caller channel.</span
+                ><span class="m1"
+                  >The fixed recording includes the hold music.</span
+                ><span class="d1"
+                  >The fixed recording puts the music on the caller
+                  channel.</span
                 >
-                  <button
-                    aria-label="Show case study 1"
-                    aria-selected="true"
-                    data-slide-index="0"
-                    role="tab"
-                    type="button"
-                  ></button>
-                  <button
-                    aria-label="Show case study 2"
-                    aria-selected="false"
-                    data-slide-index="1"
-                    role="tab"
-                    type="button"
-                  ></button>
-                  <button
-                    aria-label="Show case study 3"
-                    aria-selected="false"
-                    data-slide-index="2"
-                    role="tab"
-                    type="button"
-                  ></button>
-                </div>
-              </div>
-              <div class="work-scene-caption">
-                <span>Real QA case studies · Engineering</span>
-                <strong>Selected Work</strong>
-              </div>
-            </article>
-            <!-- 02 AI VIDEO / LIVE PRODUCER -->
-            <article
-              aria-label="Published AI-assisted affiliate video work"
-              class="work-scene ai-scene ai-real-work-scene"
-              data-scene="1"
-            >
-              <div class="ai-real-shell">
-                <div class="ai-real-head">
-                  <div>
-                    <small>Original series · AI-generated</small>
-                    <h4>From script to published reel.</h4>
-                  </div>
-                  <span>Narrative · Product · Ad concept</span>
-                </div>
-                <article class="qa-case qa-case-small ai-sample-case">
-                  <div class="qa-case-index">01</div>
-
-                  <div class="qa-case-meta">
-                    <span>Sample work · Original series · AI-generated</span>
-                  </div>
-
-                  <h5>Batang 90s — EP1 "Pa… Ulit"</h5>
-
-                  <p>
-                    A Taglish family short built entirely from AI-generated
-                    clips: script, scene prompts, six 8-second generations,
-                    edit, captions, cover. Published as a Facebook Reel.
-                  </p>
-
-                  <div class="qa-case-result">
-                    <small>Outcome</small>
-                    <strong>
-                      Six scenes, one consistent cast and room across every
-                      clip, a 58-second finished cut — 1,120 views and 30 min of
-                      watch time, all from non-followers.
-                    </strong>
-                  </div>
-
-                  <div class="qa-case-role">
-                    <small>What this shows</small>
-                    <div>
-                      <span>Script &amp; Story</span>
-                      <span>Scene Prompting</span>
-                      <span>Character Consistency</span>
-                      <span>Edit &amp; Captions</span>
-                      <span>Cover Design</span>
-                    </div>
-                  </div>
-
-                  <button
-                    class="qa-case-expand"
-                    data-qa-case-detail="aiCaseDetail01"
-                    data-qa-case-title="Batang 90s — EP1 “Pa… Ulit”"
-                    type="button"
-                  >
-                    View full case study →
-                  </button>
-
-                  <template id="aiCaseDetail01">
-                    <div class="sales-case-detail ai-case-detail">
-                      <p class="sales-case-disclaimer">
-                        Original series, not client work. Every frame is
-                        AI-generated from written prompts; the characters, home,
-                        and story are fictional. Published on the Pamana Natin
-                        Facebook page, 28 Sep 2026.
-                      </p>
-
-                      <h4>The flow</h4>
-                      <ol class="ai-flow">
-                        <li>
-                          <b>Concept &amp; script.</b> A 90s-kid premise: the
-                          Wi-Fi dies, and Isko finds something better. Written
-                          in Tagalog first, in a 3-year-old's words.
-                        </li>
-                        <li>
-                          <b>Shot list &amp; scene prompts.</b> Each scene is
-                          prompted like a test case — start state, action, end
-                          state, and locks on identity, wardrobe, prop, and
-                          location, plus an explicit negative list.
-                        </li>
-                        <li>
-                          <b>AI generation.</b> Six 8-second clips, each seeded
-                          from an approved still so the cast and room don't
-                          drift between generations.
-                        </li>
-                        <li>
-                          <b>Edit, captions, cover.</b> Cut to 58 s, Taglish
-                          captions sized for a phone, a cover with the episode
-                          hook written for a 3-second scroll-stop.
-                        </li>
-                        <li>
-                          <b>Publish &amp; measure.</b> Posted as a Reel; views,
-                          watch time, and audience split read from Facebook
-                          Insights.
-                        </li>
-                      </ol>
-
-                      <h4>The sample — six scenes</h4>
-                      <div class="ai-scene-strip">
-                        <figure>
-                          <img
-                            alt="Scene 1: Isko on the sofa holding the tablet"
-                            loading="lazy"
-                            src="assets/images/batang90s/ep1-scene1.jpg"
-                          />
-                          <figcaption>
-                            <b>01</b> Isko shakes the tablet. “Pa… wala
-                            YouTube.”
-                          </figcaption>
-                        </figure>
-                        <figure>
-                          <img
-                            alt="Scene 2: Dad and Mom exchange a look at the doorway"
-                            loading="lazy"
-                            src="assets/images/batang90s/ep1-scene2.jpg"
-                          />
-                          <figcaption>
-                            <b>02</b> Dad and Mom exchange a look at the
-                            doorway. Something has to give.
-                          </figcaption>
-                        </figure>
-                        <figure>
-                          <img
-                            alt="Scene 3: Dad kneels over an empty box with a marker"
-                            loading="lazy"
-                            src="assets/images/batang90s/ep1-scene3.jpg"
-                          />
-                          <figcaption>
-                            <b>03</b> Dad kneels over an empty box with a
-                            marker. Isko watches, tablet still in hand.
-                          </figcaption>
-                        </figure>
-                        <figure>
-                          <img
-                            alt="Scene 4: the box is a car now, Isko inside, Dad pushing"
-                            loading="lazy"
-                            src="assets/images/batang90s/ep1-scene4.jpg"
-                          />
-                          <figcaption>
-                            <b>04</b> The box is a car now. Isko inside, Dad
-                            pushing, both laughing.
-                          </figcaption>
-                        </figure>
-                        <figure>
-                          <img
-                            alt="Scene 5: Mom on the floor with coffee, watching"
-                            loading="lazy"
-                            src="assets/images/batang90s/ep1-scene5.jpg"
-                          />
-                          <figcaption>
-                            <b>05</b> Mom on the floor with coffee, watching.
-                            Isko busy in the box behind them.
-                          </figcaption>
-                        </figure>
-                        <figure>
-                          <img
-                            alt="Scene 6: Dad hands over the steering wheel, tablet forgotten"
-                            loading="lazy"
-                            src="assets/images/batang90s/ep1-scene6.jpg"
-                          />
-                          <figcaption>
-                            <b>06</b> Dad hands over the “steering wheel.” The
-                            tablet sits forgotten on the sofa.
-                          </figcaption>
-                        </figure>
-                      </div>
-
-                      <details class="ai-prompt">
-                        <summary>See the scene 1 prompt, verbatim</summary>
-                        <pre>
-ATTACH: approved Still 1 as start frame
-START STATE: Isko sits on the gray sofa frame-right, holding the blue-cased tablet, pouting at the screen.
-PRIMARY ACTION: Isko shakes the tablet twice, then turns its screen toward camera-left, toward his unseen father, and looks that way.
-SECONDARY REACTION: His lower lip trembles.
-The tablet screen shows only a small spinning loading circle on a dark background — no text, no logos.
-ISKO VOICE: Small 3-year-old Filipino boy's voice, high and soft, slightly unclear toddler consonants, short simple words, native Tagalog, never adult phrasing.
-ONLY ISKO SPEAKS: "Pa… wala YouTube."
-PERFORMANCE: slow and sad, toddler pout, small breath before "wala."
-CAMERA: medium-close, slow gentle push-in.
-END STATE: Isko holds the tablet out toward camera-left, pouting, eyes on his off-screen father.
-IDENTITY LOCK: keep Isko's face, cowlick, skin tone, and toddler proportions exactly as the start frame. No beautify, aging, or redesign.
-WARDROBE LOCK: light-yellow dinosaur t-shirt, blue shorts.
-PROP LOCK: black tablet in chunky blue rubber case, same size throughout.
-LOCATION LOCK: same sofa, walls, and light as the start frame.
-NEGATIVE: no subtitles, no on-screen text, no background music, no extra people, no face morphing, no logos.</pre
-                        >
-                        <p class="ai-prompt-note">
-                          Start state → action → end state, four locks as
-                          invariants, and a negative list. The same shape as a
-                          test case — which is why the cast and room hold across
-                          all six clips.
-                        </p>
-                      </details>
-
-                      <h4>Watch it</h4>
-                      <a
-                        class="ai-case-watch"
-                        href="https://www.facebook.com/reel/29264230333183398/"
-                        data-portfolio-video="true"
-                        data-video-title="Batang 90s — EP1 “Pa… Ulit”"
-                        data-video-link="https://www.facebook.com/reel/29264230333183398/"
-                        data-video-embed="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F29264230333183398%2F&show_text=false&width=267&t=0"
-                        rel="noopener noreferrer"
-                        target="_blank"
-                      >
-                        <img
-                          alt="Batang 90s EP1 cover: Pa… Ulit"
-                          loading="lazy"
-                          src="assets/images/batang90s/ep1-cover.jpg"
-                        />
-                        <span>▶ Play EP1 · 0:58 · Facebook Reel</span>
-                      </a>
-
-                      <div class="qa-case-role">
-                        <small>How I checked it</small>
-                        <ul class="sales-case-qc">
-                          <li>
-                            Continuity pass against the lock list: same face,
-                            cowlick, shirt, tablet case, sofa, and light in
-                            every clip — checked, not eyeballed.
-                          </li>
-                          <li>
-                            Captions read at phone size and sit inside the 9:16
-                            safe zone, clear of the Reels UI.
-                          </li>
-                          <li>
-                            The hook lands inside the first 3 seconds: cover
-                            line plus Isko's first word.
-                          </li>
-                          <li>
-                            Taglish tone pass: a 3-year-old's words, never adult
-                            phrasing.
-                          </li>
-                          <li>
-                            Numbers are from Facebook Insights (28 Sep 2026),
-                            not estimates: 1,120 views, 30 min 11 s watch time,
-                            100% non-followers. Nothing quoted that can't be
-                            screenshotted.
-                          </li>
-                        </ul>
-                      </div>
-
-                      <p class="ai-case-foot">
-                        EP2 is in production. Published product reels and the
-                        AmpX spec creative are in the AI Creative Gallery below.
-                      </p>
-                    </div>
-                  </template>
-                </article>
-              </div>
-              <div class="work-scene-caption">
-                <span>Original AI series · Script to published reel</span>
-                <strong>Selected Work</strong>
-              </div>
-            </article>
-            <!-- 03 REMOTE SALES / GLASS PIPELINE -->
-            <article
-              aria-label="Sales research prospect workflow"
-              class="work-scene sales-scene sales-research-scene"
-              data-scene="2"
-            >
-              <div aria-hidden="true" class="sales-network">
-                <svg preserveaspectratio="xMidYMid slice" viewbox="0 0 760 650">
-                  <g class="network-lines">
-                    <path
-                      d="M430 90 L560 55 L645 140 L585 245 L690 330 L625 445 L520 410 L455 545 L340 495 L270 390 L350 300 L290 180 Z"
-                    ></path>
-                    <path
-                      d="M430 90 L585 245 M560 55 L350 300 M645 140 L690 330 M585 245 L455 545 M350 300 L625 445 M290 180 L520 410"
-                    ></path>
-                    <path
-                      d="M270 390 L585 245 M340 495 L625 445 M430 90 L690 330"
-                    ></path>
-                  </g>
-                  <g class="network-nodes">
-                    <circle cx="430" cy="90" r="13"></circle>
-                    <circle cx="560" cy="55" r="11"></circle>
-                    <circle cx="645" cy="140" r="14"></circle>
-                    <circle cx="585" cy="245" r="14"></circle>
-                    <circle cx="690" cy="330" r="12"></circle>
-                    <circle cx="625" cy="445" r="16"></circle>
-                    <circle cx="520" cy="410" r="11"></circle>
-                    <circle cx="455" cy="545" r="15"></circle>
-                    <circle cx="340" cy="495" r="12"></circle>
-                    <circle cx="270" cy="390" r="13"></circle>
-                    <circle cx="350" cy="300" r="15"></circle>
-                    <circle cx="290" cy="180" r="11"></circle>
-                  </g>
-                </svg>
-              </div>
-              <div class="sales-sample-wrap">
-                <article class="qa-case qa-case-small sales-sample-case">
-                  <div class="qa-case-index">01</div>
-
-                  <div class="qa-case-meta">
-                    <span>Sample work · Fictional client, real research</span>
-                  </div>
-
-                  <h5>Waypoint — ICP Card &amp; 10-Lead Sheet</h5>
-
-                  <p>
-                    Invented "Waypoint," a B2B SaaS delivery-visibility tool, to
-                    run the full Researcher → Lead Generator workflow end to end
-                    — an ICP Card and a 10-company lead sheet against real,
-                    publicly known businesses.
-                  </p>
-
-                  <div class="qa-case-result">
-                    <small>Outcome</small>
-
-                    <strong>
-                      3 Hot, 4 Warm, 2 Cold/unconfirmed, and 1 deliberately
-                      screened out — scored honestly, not padded to look
-                      uniformly strong.
-                    </strong>
-                  </div>
-
-                  <div class="qa-case-role">
-                    <small>What this shows</small>
-
-                    <div>
-                      <span>ICP Definition</span>
-                      <span>Market Research</span>
-                      <span>Lead Scoring</span>
-                      <span>Source Validation</span>
-                      <span>Disqualification Judgment</span>
-                    </div>
-                  </div>
-
-                  <button
-                    class="qa-case-expand"
-                    data-qa-case-detail="salesCaseDetail01"
-                    data-qa-case-title="Waypoint — ICP Card &amp; 10-Lead Sheet"
-                    type="button"
-                  >
-                    View full case study →
-                  </button>
-
-                  <template id="salesCaseDetail01">
-                    <div class="sales-case-detail">
-                      <p class="sales-case-disclaimer">
-                        ⚠ Portfolio sample — not a real client engagement.
-                        "Waypoint" is fictional; the 10 target companies are
-                        real, publicly known businesses used only to show
-                        realistic ICP-matching. No personal contact data was
-                        collected — company-level only.
-                      </p>
-
-                      <h4>Offer (MVO)</h4>
-                      <table class="sales-case-table">
-                        <tr>
-                          <th>Market</th>
-                          <td>
-                            Mid-market B2B SaaS (100–800 employees) running 3+
-                            agile engineering squads across Jira/Linear + GitHub
-                            + Slack.
-                          </td>
-                        </tr>
-                        <tr>
-                          <th>Vehicle</th>
-                          <td>
-                            A delivery-visibility dashboard that auto-syncs
-                            sprint, PR, and deploy data from tools already in
-                            use.
-                          </td>
-                        </tr>
-                        <tr>
-                          <th>Outcome</th>
-                          <td>
-                            Cuts weekly sprint-status reporting from ~2–3 hrs/EM
-                            to under 15 minutes.
-                          </td>
-                        </tr>
-                      </table>
-
-                      <div class="qa-case-columns sales-case-columns">
-                        <div>
-                          <small>Pain Library (top 3)</small>
-                          <p>
-                            Manual status roll-ups across Jira/GitHub/Slack ·
-                            cross-team risk found too late · leadership can't
-                            answer "are we on track" without pinging 4–5 EMs.
-                          </p>
-                        </div>
-                        <div>
-                          <small>Triggers (top 3)</small>
-                          <p>
-                            Recent Series B/C/D funding · actively hiring
-                            EM/Dir/VP Engineering · engineering blog post about
-                            scaling.
-                          </p>
-                        </div>
-                        <div>
-                          <small>Hungry Market Test</small>
-                          <p>
-                            <strong>Verdict: HUNGRY.</strong> A funded,
-                            established competing category (LinearB, Jellyfish,
-                            Swarmia) proves real budget already moving toward
-                            this problem.
-                          </p>
-                        </div>
-                      </div>
-
-                      <h4>Lead sheet — 10 real companies</h4>
-                      <table class="sales-case-table sales-case-leads">
-                        <tr>
-                          <th>Company</th>
-                          <th>Employees</th>
-                          <th>Target role</th>
-                          <th>Trigger</th>
-                          <th>Temp.</th>
-                        </tr>
-                        <tr>
-                          <td>Render</td>
-                          <td>~209</td>
-                          <td>VP/Dir. Engineering</td>
-                          <td>3+ live EM reqs; $100M Series C ext. Feb 2026</td>
-                          <td class="temp-hot">Hot</td>
-                        </tr>
-                        <tr>
-                          <td>Temporal Technologies</td>
-                          <td>~430–611</td>
-                          <td>VP/Head of Engineering</td>
-                          <td>$550M Series E, 2026-09-14 (~2 wks old)</td>
-                          <td class="temp-hot">Hot</td>
-                        </tr>
-                        <tr>
-                          <td>Supabase</td>
-                          <td>~280+</td>
-                          <td>Engineering Manager (multi-req)</td>
-                          <td>Multiple live EM reqs, Sep 2026</td>
-                          <td class="temp-hot">Hot</td>
-                        </tr>
-                        <tr>
-                          <td>Coder</td>
-                          <td>~634–644</td>
-                          <td>VP/Dir. Engineering</td>
-                          <td>$90M Series C, 2026-04 (~5–6 mo old)</td>
-                          <td class="temp-warm">Warm</td>
-                        </tr>
-                        <tr>
-                          <td>incident.io</td>
-                          <td>~101–250</td>
-                          <td>Dir./VP Engineering</td>
-                          <td>$62M Series B, 2025-04 (~17 mo old)</td>
-                          <td class="temp-warm">Warm</td>
-                        </tr>
-                        <tr>
-                          <td>PostHog</td>
-                          <td>~200–224</td>
-                          <td>Head/VP Engineering</td>
-                          <td>Series E Sep 2025 (~1 yr old)</td>
-                          <td class="temp-warm">Warm</td>
-                        </tr>
-                        <tr>
-                          <td>LaunchDarkly</td>
-                          <td>~581–664</td>
-                          <td>VP/Dir. Engineering</td>
-                          <td>
-                            No 2026 round found — fit strong, trigger weak
-                          </td>
-                          <td class="temp-warm">Warm</td>
-                        </tr>
-                        <tr>
-                          <td>Retool</td>
-                          <td>~447</td>
-                          <td>VP/Dir. Engineering</td>
-                          <td>Last funding 2022 — no fresh trigger found</td>
-                          <td class="temp-cold">Warm/Cold</td>
-                        </tr>
-                        <tr>
-                          <td>Sourcegraph</td>
-                          <td>~138–194</td>
-                          <td>VP/Head of Engineering</td>
-                          <td>Last funding 2021 — no trigger found</td>
-                          <td class="temp-cold">Cold</td>
-                        </tr>
-                        <tr>
-                          <td>Linear</td>
-                          <td>~118–203</td>
-                          <td><i>(would-be: Head of Eng.)</i></td>
-                          <td>
-                            <b>Screened out</b> — own hiring page says "hire
-                            slowly, stay small"; opposite of this offer's pain.
-                          </td>
-                          <td class="temp-out">Not pursued</td>
-                        </tr>
-                      </table>
-
-                      <div class="qa-case-role">
-                        <small>How I validated this</small>
-                        <ul class="sales-case-qc">
-                          <li>
-                            Two-source headcount check on every company; where
-                            sources disagreed, the range is shown, not silently
-                            picked.
-                          </li>
-                          <li>
-                            Trigger freshness scored against a 90-day bar — only
-                            3 of 10 rows came back genuinely Hot.
-                          </li>
-                          <li>
-                            The 3 Hot rows' open Engineering Manager
-                            requisitions were confirmed as live listings, not
-                            inferred from headcount alone.
-                          </li>
-                          <li>
-                            Linear is included specifically to show the
-                            screen-out step — matches the ICP on paper,
-                            correctly deprioritized on reading the company's own
-                            words.
-                          </li>
-                          <li>
-                            No individual-contact fabrication — no scraped or
-                            invented person, email, or phone number anywhere.
-                          </li>
-                        </ul>
-                      </div>
-
-                      <a
-                        class="sample-work-download"
-                        download="Paul_Dedumo_Sales_Research_Sample.pdf"
-                        href="assets/documents/waypoint-sales-research-sample.pdf"
-                      >
-                        <span>↓</span> Download the full sample (PDF)
-                      </a>
-                    </div>
-                  </template>
-                </article>
-              </div>
-              <div class="work-scene-caption">
-                <span>Prospect workflow · Sales Research</span>
-                <strong>Selected Work</strong>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="section ai-gallery-section" id="ai-gallery">
-      <div class="wrap ai-gallery-wrap">
-        <div class="ai-gallery-head reveal">
-          <div>
-            <div class="eyebrow">AI Creative Gallery</div>
-
-            <h2>Built for attention.<br /><span>Designed to convert.</span></h2>
-          </div>
-
-          <div class="ai-gallery-intro">
-            <p>
-              Selected AI-assisted creative work: an original narrative series,
-              short-form product and affiliate videos, UGC-style concepts, and
-              e-commerce advertising.
-            </p>
-
-            <div
-              class="ai-gallery-types"
-              role="group"
-              aria-label="Filter gallery"
-            >
-              <button class="is-active" data-gallery-filter="all" type="button">
-                All
-              </button>
-              <button data-gallery-filter="video" type="button">
-                Video Ads
-              </button>
-              <button data-gallery-filter="ugc" type="button">
-                UGC / Lifestyle
-              </button>
-              <button data-gallery-filter="static" type="button">
-                Static Ads
-              </button>
-              <button data-gallery-filter="spec" type="button">
-                Spec work
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <div class="ai-gallery-grid">
-          <!-- 01 -->
-          <a
-            class="ai-gallery-item reveal"
-            data-gallery-type="video"
-            href="https://www.facebook.com/reel/1782567662755000/"
-            data-portfolio-video="true"
-            data-video-title="Rechargeable Mini Vacuum"
-            data-video-link="https://www.facebook.com/reel/1782567662755000/"
-            data-video-embed="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1782567662755000%2F&show_text=false&width=267&t=0"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <img
-              alt="Rechargeable Mini Vacuum AI-assisted affiliate video"
-              loading="lazy"
-              src="assets/images/affiliate-rechargeable-mini-vacuum.jpg"
-            />
-
-            <div class="ai-gallery-overlay">
-              <div class="ai-gallery-item-copy">
-                <span>AI Video Ad</span>
-                <h3>Rechargeable Mini Vacuum</h3>
-                <p>Research · Script · AI Generation · Edit</p>
-              </div>
-
-              <div class="ai-gallery-action">▶</div>
-            </div>
-          </a>
-
-          <!-- 02 -->
-          <a
-            class="ai-gallery-item reveal"
-            data-gallery-type="video"
-            href="https://www.facebook.com/reel/4676906962595794/"
-            data-portfolio-video="true"
-            data-video-title="Mini Electric Chopper"
-            data-video-link="https://www.facebook.com/reel/4676906962595794/"
-            data-video-embed="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F4676906962595794%2F&show_text=false&width=267&t=0"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <img
-              alt="Mini Electric Chopper AI-assisted affiliate video"
-              loading="lazy"
-              src="assets/images/affiliate-mini-electric-chopper.jpg"
-            />
-
-            <div class="ai-gallery-overlay">
-              <div class="ai-gallery-item-copy">
-                <span>AI Video Ad</span>
-                <h3>Mini Electric Chopper</h3>
-                <p>Product Creative · Short-form · Social</p>
-              </div>
-
-              <div class="ai-gallery-action">▶</div>
-            </div>
-          </a>
-
-          <!-- 03 -->
-          <a
-            class="ai-gallery-item reveal"
-            data-gallery-type="video"
-            href="https://www.facebook.com/reel/1414885074164660/"
-            data-portfolio-video="true"
-            data-video-title="Mini Bag Sealer"
-            data-video-link="https://www.facebook.com/reel/1414885074164660/"
-            data-video-embed="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1414885074164660%2F&show_text=false&width=267&t=0"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <img
-              alt="Mini Bag Sealer AI-assisted affiliate video"
-              loading="lazy"
-              src="assets/images/affiliate-mini-bag-sealer.jpg"
-            />
-
-            <div class="ai-gallery-overlay">
-              <div class="ai-gallery-item-copy">
-                <span>AI Video Ad</span>
-                <h3>Mini Bag Sealer</h3>
-                <p>Script · AI Production · Editing</p>
-              </div>
-
-              <div class="ai-gallery-action">▶</div>
-            </div>
-          </a>
-
-          <!-- 00 — ORIGINAL SERIES: Batang 90s EP1 -->
-          <a
-            class="ai-gallery-item reveal"
-            data-gallery-type="video"
-            href="https://www.facebook.com/reel/29264230333183398/"
-            data-portfolio-video="true"
-            data-video-title="Batang 90s — EP1 “Pa… Ulit”"
-            data-video-link="https://www.facebook.com/reel/29264230333183398/"
-            data-video-embed="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F29264230333183398%2F&show_text=false&width=267&t=0"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <img
-              alt="Batang 90s EP1 — original AI-generated Taglish short"
-              loading="lazy"
-              src="assets/images/batang90s/ep1-cover.jpg"
-            />
-            <span class="ai-gallery-badge ai-gallery-badge-right"
-              >Original series</span
-            >
-
-            <div class="ai-gallery-overlay">
-              <div class="ai-gallery-item-copy">
-                <span>Narrative · AI-generated</span>
-                <h3>Batang 90s — EP1</h3>
-                <p>Script · Scene Prompts · Generation · Edit · Publish</p>
-              </div>
-
-              <div class="ai-gallery-action">▶</div>
-            </div>
-          </a>
-
-          <!-- 04 — SPEC WORK: AmpX before/after (unsolicited sample) -->
-          <a
-            id="ampx"
-            class="ai-gallery-item reveal"
-            data-gallery-type="ugc spec"
-            data-portfolio-image="true"
-            data-image-title="AmpX E-Bike Conversion Kit — spec creative"
-            data-image-kicker="Spec work · Before → After"
-            data-image-brief="Brief: AmpX sells e-bike conversion kits. Their listing photo showed the box, not the product. Made: a UGC-style lifestyle frame that lays out every kit component on the bench so a buyer sees what arrives. Checked: component count and layout matched the kit contents list; framing keeps the rider, bike, and kit in one read."
-            data-image-src="assets/images/ai-gallery/ampx-before-after.jpg"
-            href="assets/images/ai-gallery/ampx-before-after.jpg"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <img
-              alt="AmpX e-bike conversion kit — before and after spec creative"
-              loading="lazy"
-              src="assets/images/ai-gallery/ampx-after.jpg"
-            />
-            <span class="ai-gallery-badge">Spec work</span>
-
-            <div class="ai-gallery-overlay">
-              <div class="ai-gallery-item-copy">
-                <span>UGC / Lifestyle · Spec creative</span>
-                <h3>AmpX E-Bike Conversion Kit</h3>
-                <p>Before → After · Product Layout · AI Lifestyle</p>
-              </div>
-
-              <div class="ai-gallery-action">↔</div>
-            </div>
-          </a>
-
-          <!-- 04b — SPEC WORK: Easy Lean Meals static ad carousel (unsolicited sample) -->
-          <a
-            id="lean"
-            class="ai-gallery-item reveal"
-            data-gallery-type="static spec"
-            data-portfolio-image="true"
-            data-image-title="Easy Lean Meals — 5-panel ad carousel"
-            data-image-kicker="Spec work · Static ad carousel"
-            data-image-brief="Brief: sell a no-cook, assemble-only dinner routine to people too tired to cook after work. Made: a 5-panel static ad carousel — problem, agitation, the assemble-don't-cook reframe, 3 concrete dinner options, and a close. Checked: the hook (panel 1) reads in under a second; each panel's headline stands alone if scrolled past quickly; product callouts stay legible at feed size."
-            data-image-src="assets/images/ai-gallery/lean-full.jpg"
-            href="assets/images/ai-gallery/lean-full.jpg"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <img
-              alt="Easy Lean Meals static ad carousel, panel 1: Too tired to cook after work?"
-              loading="lazy"
-              src="assets/images/ai-gallery/lean-thumb.jpg"
-            />
-            <span class="ai-gallery-badge">Spec work</span>
-
-            <div class="ai-gallery-overlay">
-              <div class="ai-gallery-item-copy">
-                <span>Static Ad · Spec creative</span>
-                <h3>Easy Lean Meals</h3>
-                <p>5-Panel Carousel · Problem → Solution → CTA</p>
-              </div>
-
-              <div class="ai-gallery-action">↔</div>
-            </div>
-          </a>
-
-          <!-- 05 — CTA: spec work for your brand -->
-          <a
-            class="ai-gallery-item ai-gallery-cta reveal"
-            data-gallery-type="all"
-            href="mailto:pauldedumo@gmail.com?subject=Spec%20sample%20request%20for%20%5Byour%20brand%5D&body=Hi%20Paul%2C%0A%0ABrand%3A%20%0AProduct%20or%20role%3A%20%0AWhat%20I%27d%20like%20to%20see%20(reel%20%2F%20ad%20%2F%20bug%20report%20%2F%20lead%20list)%3A%20%0A"
-          >
-            <div class="ai-gallery-cta-inner">
-              <span>Applying to your company?</span>
-              <h3>I'll make a sample first.</h3>
-              <p>
-                Send me your product or role. You get one finished piece — a
-                reel, an ad, a bug report, or a qualified lead list — in your
-                brand's voice, with a note on how I checked it. Before we ever
-                talk rates.
               </p>
-              <strong>Request a spec sample →</strong>
             </div>
-          </a>
-        </div>
-
-        <div class="ai-gallery-footer reveal">
-          <span></span>
-
-          <p>From product research to <strong>finished creative.</strong></p>
-        </div>
-      </div>
-    </section>
-    <section
-      class="section testimonials-section testimonials-v35"
-      id="testimonials"
-    >
-      <div class="wrap testimonial-design-shell">
-        <aside aria-hidden="true" class="testimonial-rail reveal">
-          <div class="testimonial-rail-word">Testimonials</div>
-          <div class="testimonial-rail-track">
-            <span
-              class="testimonial-rail-progress"
-              id="testimonialProgress"
-            ></span>
-          </div>
-          <div class="testimonial-count">
-            <strong id="testimonialCurrent">01</strong>
-            <span>/ 02</span>
-          </div>
-        </aside>
-        <div class="testimonial-stage reveal">
-          <div class="testimonial-stage-top">
-            <div>
-              <div class="eyebrow">From people I've worked with</div>
-              <p>Recommendations shared publicly on LinkedIn.</p>
-            </div>
+          </article>
+          <article class="proof" id="code">
+            <h3>Can a guest place an order?</h3>
+            <p>
+              I built a demo shop and tested sign-in, checkout and order totals
+              with Playwright and TypeScript. Two browser tests and six API
+              tests passed in the local Chromium run.
+            </p>
+            <p>
+              <a href="automation-report/">View test report</a> ·
+              <a download href="checkout-qa.zip">Source ZIP</a> ·
+              <a href="media/paul-dedumo-qa-resume.pdf">QA résumé</a>
+            </p>
             <a
-              class="testimonial-linkedin-source"
-              href="https://www.linkedin.com/in/ryandedumo/"
-              rel="noopener noreferrer"
-              target="_blank"
+              class="reach"
+              href="mailto:pauldedumo@gmail.com?subject=Discuss%20a%20QA%20role"
+              >Discuss a QA role ↗</a
             >
-              <span class="testimonial-linkedin-icon">in</span>
-              View on LinkedIn ↗
-            </a>
-          </div>
-          <div class="testimonial-slides" id="testimonialSlides">
-            <article class="testimonial-slide active" data-index="0">
-              <div class="testimonial-quote-mark">“</div>
-              <blockquote>
-                Ryan was a very reliable software engineer. Aside from his usual
-                responsibilities as a tester, he would usually be given other
-                tasks like developing tools to improve testing processes. These
-                he completes with flying colors.
-              </blockquote>
-              <p class="testimonial-continuation">
-                <span class="testimonial-note-label">My takeaway</span>
-                Read alongside the rest of her recommendation: technical
-                initiative, approachability, and willingness to help the team.
-              </p>
-              <div class="testimonial-person">
-                <div class="testimonial-avatar">ME</div>
-                <div>
-                  <strong>Maryan E.</strong>
-                  <span>Former colleague · LinkedIn recommendation</span>
+          </article>
+          <details class="more">
+            <summary>Three more QA cases and site tests</summary>
+            <div class="cases">
+              <article class="case">
+                <div
+                  class="cv dnc"
+                  role="img"
+                  aria-label="The Do Not Call screen finds no numbers, but the database holds a blocked entry."
+                >
+                  <div>
+                    <em>Do Not Call screen</em>
+                    <p class="q">(212) 555-0142</p>
+                    <p class="none">No numbers found</p>
+                  </div>
+                  <div>
+                    <em>Database</em>
+                    <p class="hit">
+                      <code>9c41…e7f2</code><b>Blocked</b
+                      ><svg
+                        viewBox="0 0 300 60"
+                        preserveAspectRatio="none"
+                        aria-hidden="true"
+                      >
+                        <path
+                          class="pen"
+                          pathLength="1"
+                          d="M190 3C80-4-6 10 3 33s130 28 210 22 100-34 50-45S130 0 90 5"
+                        />
+                      </svg>
+                    </p>
+                  </div>
                 </div>
-              </div>
-            </article>
-            <article
-              aria-hidden="true"
-              class="testimonial-slide"
-              data-index="1"
-            >
-              <div class="testimonial-quote-mark">“</div>
-              <blockquote>
-                Ryan is one of those employees that go beyond his scope and
-                performs not only the task assigned to him. We are in the same
-                team in testing but I know him as a Developer which constantly
-                improving his skills.
-              </blockquote>
-              <p class="testimonial-continuation">
-                <span class="testimonial-note-label">My takeaway</span>
-                Read alongside the rest of his recommendation: work ethic,
-                initiative, and a habit of going beyond assigned
-                responsibilities.
-              </p>
-              <div class="testimonial-person">
-                <div class="testimonial-avatar">LA</div>
-                <div>
-                  <strong>Lysander Arbis</strong>
-                  <span>Former teammate · LinkedIn recommendation</span>
+                <div class="ct">
+                  <h3>A blocked call with nothing on screen</h3>
+                  <p>
+                    A test call failed even though the Do Not Call list was
+                    empty. A database query revealed a hidden block.
+                  </p>
+                  <p>
+                    After the fix, I removed, added and removed the number
+                    again. The call connected, failed and connected again as
+                    expected.
+                  </p>
+                  <p><small>SQL · Regression testing</small></p>
                 </div>
-              </div>
-            </article>
+              </article>
+              <article class="case">
+                <div class="cv">
+                  <svg
+                    class="line"
+                    viewBox="0 0 360 240"
+                    role="img"
+                    aria-label="A manual test sheet turns into an automated test file."
+                  >
+                    <g transform="translate(22 34)">
+                      <rect width="126" height="172" rx="14" />
+                      <text x="0" y="-12">TestRail</text>
+                      <path
+                        d="M16 26h12v12H16zM16 58h12v12H16zM16 90h12v12H16zM16 122h12v12H16zM40 32h66M40 64h52M40 96h70M40 128h44"
+                      />
+                      <path
+                        class="pen"
+                        pathLength="1"
+                        d="M15 30l6 7 11-15M15 94l6 7 11-15M15 126l6 7 11-15"
+                      />
+                    </g>
+                    <path d="M160 120h30m-9-8 9 8-9 8" />
+                    <g transform="translate(202 34)">
+                      <rect width="136" height="172" rx="14" class="lift" />
+                      <text x="0" y="-12">WebdriverIO</text>
+                      <path d="M0 28h136" />
+                      <path
+                        d="M14 14h.1M24 14h.1M34 14h.1"
+                        stroke-width="3.5"
+                      />
+                      <path
+                        d="M16 48h34M58 48h50M28 66h22M58 66h36M28 84h46M16 102h12M16 124h40M64 124h32M28 142h30M66 142h44M16 160h12"
+                      />
+                    </g>
+                  </svg>
+                </div>
+                <div class="ct">
+                  <h3>Automating regression tests</h3>
+                  <p>
+                    The team repeated the same manual checks before releases. I
+                    reviewed the TestRail cases and selected repeatable
+                    scenarios for automation.
+                  </p>
+                  <p>
+                    I translated each step and expected result into a script the
+                    team could rerun.
+                  </p>
+                  <p><small>TestRail · WebdriverIO · TypeScript</small></p>
+                </div>
+              </article>
+              <article id="site-code" class="case">
+                <div
+                  class="cv term"
+                  role="img"
+                  aria-label="A sample of my portfolio checks for links, layout, accessibility and console errors."
+                >
+                  <em>portfolio.spec.js</em>
+                  <ol>
+                    <li>no console errors on load</li>
+                    <li>no horizontal overflow</li>
+                    <li>every local link resolves</li>
+                    <li>content visible without JavaScript</li>
+                    <li>no accessibility violations</li>
+                  </ol>
+                  <p>Desktop and mobile checks</p>
+                </div>
+                <div class="ct">
+                  <h3>Playwright tests for this portfolio</h3>
+                  <p>
+                    A layout change can hide content on a phone or break
+                    keyboard navigation. My Playwright suite checks the
+                    portfolio on desktop and mobile, including the contact flow
+                    and résumé links.
+                  </p>
+                  <p>
+                    <a
+                      href="https://github.com/pradedumo/pradedumo.github.io/blob/main/tests/portfolio.spec.js"
+                      target="_blank"
+                      rel="noopener"
+                      >Read the code</a
+                    >
+                    or
+                    <a
+                      href="https://github.com/pradedumo/pradedumo.github.io/actions/workflows/test.yml"
+                      target="_blank"
+                      rel="noopener"
+                      >see the latest runs</a
+                    >.
+                  </p>
+                  <p><small>Playwright · axe · GitHub Actions</small></p>
+                </div>
+              </article>
+            </div>
+          </details>
+        </section>
+
+        <section class="video-work" id="video" aria-labelledby="video-h">
+          <div class="head">
+            <h2 id="video-h">AI video &amp; UGC</h2>
+            <p>Two affiliate ads for Worth It Finds PH.</p>
           </div>
-          <div class="testimonial-controls">
-            <div class="testimonial-control-line"></div>
-            <button
-              aria-label="Previous testimonial"
-              class="testimonial-arrow"
-              id="testimonialPrev"
-              type="button"
-            >
-              ←
-            </button>
-            <button
-              aria-label="Next testimonial"
-              class="testimonial-arrow"
-              id="testimonialNext"
-              type="button"
-            >
+          <div class="ad-nav">
+            <button type="button" aria-label="Previous ad" aria-controls="ads">
+              ←</button
+            ><span aria-live="polite">1 of 2 · Roller blinds</span
+            ><button type="button" aria-label="Next ad" aria-controls="ads">
               →
             </button>
           </div>
-        </div>
-      </div>
-    </section>
-    <section class="video-section video-real-project" id="video">
-      <div class="video-sticky">
-        <div class="video-top">
-          <div class="eyebrow" style="color: #9fb0c4">
-            AI Video / Featured project
+          <div class="spots" id="ads">
+            <figure>
+              <video
+                controls
+                playsinline
+                preload="none"
+                data-poster="media/blinds.jpg"
+                aria-label="Roller blinds, Worth It Finds affiliate ad"
+              >
+                <source
+                  media="(max-width: 820px), (pointer: coarse)"
+                  src="media/blinds-720.mp4"
+                  type="video/mp4"
+                />
+                <source src="media/blinds.mp4" type="video/mp4" />
+                <track
+                  kind="captions"
+                  label="English"
+                  srclang="en"
+                  src="media/blinds.vtt"
+                />
+                <a href="media/blinds.mp4">Watch the roller blinds ad</a>
+              </video>
+              <figcaption>
+                <small>16 sec · AI avatar</small>
+                <h3>Roller blinds</h3>
+                <p>
+                  How do you cut the glare without darkening the room? I kept
+                  the window in frame so you can see what changes with one pull.
+                </p>
+              </figcaption>
+            </figure>
+            <figure>
+              <video
+                controls
+                playsinline
+                preload="none"
+                data-poster="media/heels.jpg"
+                aria-label="Block heels, Worth It Finds affiliate ad"
+              >
+                <source
+                  media="(max-width: 820px), (pointer: coarse)"
+                  src="media/heels-720.mp4"
+                  type="video/mp4"
+                />
+                <source src="media/heels.mp4" type="video/mp4" />
+                <track
+                  kind="captions"
+                  label="English"
+                  srclang="en"
+                  src="media/heels.vtt"
+                />
+                <a href="media/heels.mp4">Watch the block heels ad</a>
+              </video>
+              <figcaption>
+                <small>19 sec · AI avatar</small>
+                <h3>Block heels</h3>
+                <p>
+                  Two hours into a party, a guest kicks off her stilettos. I cut
+                  to a close-up of the wider heel and ankle strap on her spare
+                  pair.
+                </p>
+              </figcaption>
+            </figure>
           </div>
-          <h2>From research<br />to published reel.</h2>
-        </div>
-        <div class="video-frame real-video-frame" id="videoFrame">
-          <a
-            aria-label="Watch reel: Batang 90s EP1 on Facebook"
-            class="featured-reel-media"
-            href="https://www.facebook.com/reel/29264230333183398/"
-            data-portfolio-video="true"
-            data-video-title="Batang 90s — EP1 “Pa… Ulit”"
-            data-video-link="https://www.facebook.com/reel/29264230333183398/"
-            data-video-embed="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F29264230333183398%2F&show_text=false&width=267&t=0"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <img
-              alt="Batang 90s EP1 cover"
-              src="assets/images/batang90s/ep1-cover.jpg"
-            />
-            <span class="featured-play">▶</span>
-            <span class="featured-watch">Watch reel ↗</span>
-          </a>
-          <div class="featured-reel-copy">
-            <div class="featured-kicker">Pamana Natin · Facebook Reel</div>
-            <h3>Batang 90s<br />EP1 “Pa… Ulit”</h3>
+          <article class="proof">
+            <h3>Which opening gets buyers to click?</h3>
             <p>
-              An original Taglish family short, every frame AI-generated from
-              written prompts — script, scene prompts, generation, edit,
-              captions, cover, publish.
+              For a US equestrian brand, I submitted 20+ ads across six test
+              groups in two weeks. Here’s how the best ad performed.
             </p>
-            <div class="featured-metrics">
-              <div><strong>1,120</strong><span>Views</span></div>
-              <div><strong>30:11</strong><span>Watch time</span></div>
-              <div><strong>100%</strong><span>Non-followers</span></div>
-              <div><strong>0:58</strong><span>Runtime</span></div>
+            <dl class="metrics">
+              <div>
+                <dt>Purchases</dt>
+                <dd>12</dd>
+              </div>
+              <div>
+                <dt>ROAS</dt>
+                <dd>1.93×</dd>
+              </div>
+              <div>
+                <dt>Spend</dt>
+                <dd>$688</dd>
+              </div>
+            </dl>
+            <details>
+              <summary>How I tested the openings</summary>
+              <p>
+                My hypothesis was that showing the price up front could help
+                buyers decide sooner. I kept the body fixed and varied one
+                element per version, such as the first visual, hook or price
+                placement.
+              </p>
+              <p>
+                On days 2, 5 and 7, I checked click-through rate, cost per
+                click, adds to cart and return on ad spend. The top ad recorded
+                a 39.3% hook rate, 30% hold rate and 6.75% link click-through
+                rate.
+              </p>
+              <p>
+                One small-budget result can’t tell us which change helped. Next
+                I’d compare the same opening with and without the price and
+                track cost per purchase.
+              </p>
+            </details>
+            <a href="media/creative-resume.pdf">Creative résumé · PDF</a
+            ><a
+              class="reach"
+              href="mailto:pauldedumo@gmail.com?subject=Discuss%20a%20video%20project"
+              >Discuss a video project ↗</a
+            >
+          </article>
+          <details class="more">
+            <summary>More video work · Batang 90s and Vast Lumen</summary>
+            <article class="episode">
+              <a
+                href="https://www.facebook.com/reel/29264230333183398/"
+                aria-label="Watch Batang 90s episode one on Facebook"
+                ><img
+                  loading="lazy"
+                  src="media/batang.jpg"
+                  width="135"
+                  height="180"
+                  alt="Batang 90s episode one"
+              /></a>
+              <div>
+                <h3>Batang 90s · Episode 1</h3>
+                <p>
+                  I made a 58-second story about growing up in the Philippines.
+                  The first episode reached viewers beyond the page’s followers.
+                </p>
+                <p>
+                  <strong>1,120 views</strong> · 30 min 11 sec of watch time ·
+                  100% of views from non-followers
+                </p>
+                <small>Facebook Insights · 28 Sep 2026</small>
+                <a href="https://www.facebook.com/reel/29264230333183398/"
+                  >Watch the episode ↗</a
+                >
+              </div>
+            </article>
+            <div class="sub">
+              <h3>Vast Lumen</h3>
+              <p>
+                On my own channel, I recreate everyday moments from the past. I
+                research, direct and edit each short.
+              </p>
             </div>
-            <div class="featured-insight-note">
-              Facebook Insights snapshot · 28 Sep 2026 · Full flow and scene
-              prompts in the Work section above
+            <ul class="reels">
+              <li>
+                <a
+                  href="https://youtube.com/shorts/kHMaCWSUgdM"
+                  target="_blank"
+                  rel="noopener"
+                  ><i class="shot" style="background-image: url(media/snow.jpg)"
+                    ><canvas width="432" height="768" data-cell="5"></canvas></i
+                  ><b>Snow Day</b><span>1996</span></a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://youtube.com/shorts/_l2K_s4bbsM"
+                  target="_blank"
+                  rel="noopener"
+                  ><i
+                    class="shot"
+                    style="background-image: url(media/morning.jpg)"
+                    ><canvas width="432" height="768" data-cell="2"></canvas></i
+                  ><b>Saturday Morning</b><span>1996</span></a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.facebook.com/reel/1638266314229847/"
+                  target="_blank"
+                  rel="noopener"
+                  ><i class="shot" style="background-image: url(media/rome.jpg)"
+                    ><canvas width="432" height="768" data-cell="4"></canvas></i
+                  ><b>Breakfast in Rome</b><span>100 AD</span></a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://youtube.com/shorts/NwLl7TzinbE"
+                  target="_blank"
+                  rel="noopener"
+                  ><i
+                    class="shot"
+                    style="background-image: url(media/present.jpg)"
+                    ><canvas width="432" height="768" data-cell="6"></canvas></i
+                  ><b>The One Big Present</b><span>1996</span></a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://youtube.com/shorts/odI-0zsjQtw"
+                  target="_blank"
+                  rel="noopener"
+                  ><i class="shot" style="background-image: url(media/trip.jpg)"
+                    ><canvas width="432" height="768" data-cell="9"></canvas></i
+                  ><b>The Road Trip</b><span>1996</span></a
+                >
+              </li>
+            </ul>
+          </details>
+        </section>
+
+        <section class="about" aria-labelledby="about-h">
+          <div class="bio">
+            <figure class="portrait">
+              <img
+                src="media/hero-portrait.webp"
+                loading="lazy"
+                decoding="async"
+                width="900"
+                height="1350"
+                alt="Paul Ryan Dedumo"
+              />
+              <figcaption>
+                <a href="https://www.linkedin.com/in/ryandedumo/">LinkedIn ↗</a
+                ><a href="https://github.com/pradedumo">GitHub ↗</a>
+              </figcaption>
+            </figure>
+            <div class="intro">
+              <h2 class="two" id="about-h">
+                QA engineer by trade.
+                <span><i class="nb">Customer-first</i> by habit.</span>
+              </h2>
+              <div class="read">
+                <p>
+                  I put a test call on hold and heard music. When I played back
+                  the recording, I heard silence. Finding gaps like that has
+                  been my job for <mark data-pen="ring">10+ years.</mark>
+                </p>
+                <p>
+                  I automate web, Android and API tests in TypeScript and
+                  Python.
+                </p>
+                <p>
+                  For AI ads, I
+                  <mark data-pen="line">start with the buyer.</mark> What would
+                  they need to see before they’d buy? I build the video around
+                  that question.
+                </p>
+              </div>
             </div>
           </div>
+        </section>
+
+        <div class="tint career">
+          <section class="exp" id="experience">
+            <div class="fan" aria-hidden="true">
+              <i><b class="cell" style="--c: 1; --r: 1"></b></i
+              ><i><b class="cell" style="--c: 0; --r: 0"></b></i
+              ><i><b class="cell" style="--c: 2; --r: 0"></b></i
+              ><i><b class="cell" style="--c: 0; --r: 2"></b></i
+              ><i><b class="cell" style="--c: 0; --r: 1"></b></i
+              ><i><b class="cell" style="--c: 3; --r: 2"></b></i>
+            </div>
+            <h2 class="two">Experience <span>in QA and video</span></h2>
+            <div class="jobs current">
+              <details name="job" open>
+                <summary>
+                  <i class="ava" style="background: #2f5d8c">U</i
+                  ><span class="ti"><b>UJET</b> QA engineer</span
+                  ><span class="su">Remote</span
+                  ><time>Jun 2024 – Jun 2026</time>
+                </summary>
+                <div>
+                  <p>
+                    Led testing for whole features, from the test plan to
+                    release day, on web and Android. I moved the automated tests
+                    from old JavaScript to TypeScript.
+                  </p>
+                  <p>
+                    I tested REST APIs with Postman and checked releases across
+                    browsers and devices with BrowserStack.
+                  </p>
+                </div>
+              </details>
+            </div>
+            <section class="recs" aria-labelledby="recs-title">
+              <h3 id="recs-title">LinkedIn recommendation</h3>
+              <figure>
+                <blockquote>
+                  “Ryan was a very reliable software engineer. Aside from his
+                  usual responsibilities as a tester, he would usually be given
+                  other tasks like developing tools to improve testing
+                  processes. These he completes with flying colors.”
+                </blockquote>
+                <figcaption>Maryan E. <span>Former colleague</span></figcaption>
+              </figure>
+            </section>
+            <details class="skills">
+              <summary>More roles and recommendations</summary>
+              <div class="disciplines">
+                <section class="qa-jobs">
+                  <h3>Software quality engineering</h3>
+                  <div class="jobs">
+                    <details name="past">
+                      <summary>
+                        <i class="ava" style="background: #6b4ba3">A</i
+                        ><span class="ti"
+                          ><b>Accenture</b> Firmware and embedded engineering
+                          specialist</span
+                        ><span class="su"
+                          >In-car screens and entertainment systems</span
+                        ><time>2023-2024</time>
+                      </summary>
+                      <div>
+                        <p>
+                          Set up the remote test lab and led the automation
+                          plan. Rewrote Android tests in pytest so they ran
+                          faster and failed less for no reason. Built Power BI
+                          dashboards that showed the team where bugs were piling
+                          up.
+                        </p>
+                      </div>
+                    </details>
+                    <details name="past">
+                      <summary>
+                        <i class="ava" style="background: #6b4ba3">A</i
+                        ><span class="ti"
+                          ><b>Accenture</b> Application developer, senior
+                          analyst</span
+                        ><span class="su">Software for enterprise clients</span
+                        ><time>2019-2023</time>
+                      </summary>
+                      <div>
+                        <p>
+                          Wrote test scripts that cut down manual testing, and
+                          checked system models against the source code.
+                        </p>
+                      </div>
+                    </details>
+                    <details name="past">
+                      <summary>
+                        <i class="ava" style="background: #6b4ba3">A</i
+                        ><span class="ti"
+                          ><b>Accenture</b> Application developer, analyst</span
+                        ><span class="su">Software for enterprise clients</span
+                        ><time>2016-2019</time>
+                      </summary>
+                      <div>
+                        <p>
+                          Tested code against what the client asked for, built
+                          Jira workflows, and made small internal tools with
+                          Jenkins and Excel.
+                        </p>
+                      </div>
+                    </details>
+                  </div>
+                </section>
+                <section class="creative-jobs">
+                  <h3>AI video and creative strategy</h3>
+                  <div class="jobs">
+                    <details name="past">
+                      <summary>
+                        <i class="ava" style="background: #9c3b2e">H</i
+                        ><span class="ti"
+                          ><b>US equestrian brand</b> AI video strategist</span
+                        ><span class="su">Remote contract</span
+                        ><time>Oct-Dec 2026</time>
+                      </summary>
+                      <div>
+                        <p>
+                          I submitted 20+ ads in six test groups during my first
+                          two weeks, covering scripts, video, captions and ad
+                          copy for Facebook and Instagram. Each one tested a
+                          single change. I read the results two, five and seven
+                          days in, then said what to stop, keep or change.
+                        </p>
+                        <p>
+                          One ad recorded 12 purchases, a 6.75% link
+                          click-through rate and 1.93× return on $688 in ad
+                          spend. This was one small-budget test.
+                        </p>
+                      </div>
+                    </details>
+                    <details name="past">
+                      <summary>
+                        <i class="ava" style="background: #68588c">W</i
+                        ><span class="ti"
+                          ><b>Worth It Finds PH</b> Affiliate video
+                          creator</span
+                        ><span class="su">Product demonstrations</span
+                        ><time>2026</time>
+                      </summary>
+                      <div>
+                        <p>
+                          I research products, storyboard buyer questions,
+                          direct AI avatars and edit short affiliate videos.
+                          <a href="#video">Watch two examples</a>.
+                        </p>
+                      </div>
+                    </details>
+                    <details name="past">
+                      <summary>
+                        <i
+                          class="ava"
+                          style="
+                            background: url(media/vastlumen.jpg) center/cover;
+                          "
+                        ></i
+                        ><span class="ti"
+                          ><b>Vast Lumen</b> AI video creator</span
+                        ><span class="su">My own channel</span
+                        ><time>2026-now</time>
+                      </summary>
+                      <div>
+                        <p>
+                          Short history reels made with AI video, on YouTube,
+                          Instagram and Facebook. I research, write, direct,
+                          edit and check them, and I built the tools I use to
+                          make them.
+                        </p>
+                      </div>
+                    </details>
+                  </div>
+                </section>
+              </div>
+              <div class="recs">
+                <figure>
+                  <blockquote>
+                    “Ryan is one of those employees that go beyond his scope and
+                    performs not only the task assigned to him.”
+                  </blockquote>
+                  <figcaption>
+                    Lysander Arbis <span>Former teammate</span>
+                  </figcaption>
+                </figure>
+              </div>
+            </details>
+            <details class="skills">
+              <summary>Training and tools</summary>
+              <div class="kit">
+                <h3>Training</h3>
+                <ul>
+                  <li>
+                    BS Electronics and Communication Engineering, University of
+                    San Carlos
+                  </li>
+                  <li>
+                    Remote sales training, Parliament+ ·
+                    <a
+                      href="media/waypoint-sales-research-sample.pdf"
+                      target="_blank"
+                      rel="noopener"
+                      >Sales research sample (PDF)</a
+                    >
+                  </li>
+                </ul>
+                <h3>Software testing</h3>
+                <p>
+                  TypeScript, Python, WebdriverIO, Playwright, Postman,
+                  BrowserStack, pytest, Jenkins, GitHub Actions, Jira and Power
+                  BI.
+                </p>
+                <h3>Video and research</h3>
+                <p>
+                  Google Flow, CapCut, Remotion, HyperFrames, Claude Code, n8n,
+                  Meta Ad Library and vidIQ.
+                </p>
+              </div>
+            </details>
+          </section>
         </div>
-        <div class="video-process ai-real-process">
-          <span>Concept + Script</span>
-          <span>Scene Prompts</span>
-          <span>AI Generation</span>
-          <span>Edit + Captions + Cover</span>
-          <span>Publish + Measure</span>
+        <details class="more">
+          <summary>Explore my video process and live checklist</summary>
+          <section class="check" id="check">
+            <div class="pin">
+              <figure>
+                <i class="shot" style="background-image: url(media/phone.jpg)"
+                  ><canvas id="bad" width="540" height="960"></canvas></i
+                ><img
+                  loading="lazy"
+                  decoding="async"
+                  src="media/fault.jpg"
+                  alt="A child holds a telephone handset while a second handset is still on the wall phone."
+                  class="still"
+                />
+                <svg viewBox="0 0 720 1280" aria-hidden="true">
+                  <path
+                    pathLength="1"
+                    d="M2 30C40 8 112 10 134 60c18 50 16 120-34 145-22 9-34 17-30 45 12 80 30 120 58 170 22 70 32 110 57 132 55-7 107 38 118 108 5 80-41 112-88 110-45-6-75-70-87-130C108 560 60 420 36 330 20 260 8 200 2 150"
+                  />
+                  <path
+                    pathLength="1"
+                    class="b"
+                    d="M268 552V330c18-12 31-34 31-80 0-50-37-83-84-83s-85 33-85 83c0 42 9 56 9 86v52"
+                  />
+                </svg>
+              </figure>
+              <div class="say">
+                <p class="ask">One take I didn’t use. Can you see why?</p>
+                <div class="tell">
+                  <h2>There are two handsets.</h2>
+                  <p>
+                    One is in the child’s hand. The other is still on the wall.
+                    At full speed, it’s easy to miss.
+                  </p>
+                  <p>
+                    I use the same check on product shots, from the shape of a
+                    buckle to the text on a label.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="process" id="process">
+            <div class="hold">
+              <h2 class="two">
+                Five steps <span>from product link to finished ad</span>
+              </h2>
+              <div class="rule">
+                <i class="ticks"></i><i class="ticks on"></i
+                ><b class="pill" aria-hidden="true"
+                  ><i class="n">1</i><span>Find the buyer</span></b
+                >
+                <button type="button" aria-label="Step 1, find the buyer">
+                  1</button
+                ><button type="button" aria-label="Step 2, plan the test">
+                  2</button
+                ><button
+                  type="button"
+                  aria-label="Step 3, write and storyboard"
+                >
+                  3</button
+                ><button type="button" aria-label="Step 4, make the ad">
+                  4</button
+                ><button
+                  type="button"
+                  aria-label="Step 5, check it and read the results"
+                >
+                  5
+                </button>
+              </div>
+              <ol class="steps">
+                <li data-name="Find the buyer">
+                  <div class="txt">
+                    <i class="n">1</i>
+                    <h3>Find the buyer</h3>
+                    <p>
+                      I read reviews, comments and rival ads to see who buys
+                      your product, and what nearly stops them.
+                    </p>
+                  </div>
+                  <div class="viz">
+                    <svg
+                      viewBox="34 62 542 300"
+                      class="line"
+                      aria-hidden="true"
+                    >
+                      <path class="dash" d="M40 262H560" />
+                      <g transform="matrix(.84 -.13 0 1 48 138)">
+                        <rect width="142" height="206" rx="10" />
+                        <path
+                          d="m18 24 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1zM42 24l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1zM66 24l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1zM90 24l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"
+                        />
+                        <path
+                          d="M14 66h112M14 82h96M14 98h108M14 126h84M14 142h112M14 158h60M14 184h96"
+                        />
+                        <path
+                          class="pen"
+                          pathLength="1"
+                          d="M12 151c36-5 78-5 116-1"
+                        />
+                        <text x="0" y="-14">Reviews</text>
+                      </g>
+                      <g transform="matrix(.74 -.13 0 1 184 122)">
+                        <rect width="142" height="206" rx="10" />
+                        <path
+                          d="M14 18h84a8 8 0 0 1 8 8v22a8 8 0 0 1-8 8H34l-12 10V56h-8a0 0 0 0 1 0 0zM128 78H52a8 8 0 0 0-8 8v22a8 8 0 0 0 8 8h52l12 10v-10h12zM14 140h70a8 8 0 0 1 8 8v22a8 8 0 0 1-8 8H34l-12 10v-10h-8z"
+                        />
+                        <path
+                          d="M26 32h62M26 43h40M56 92h58M56 103h34M26 154h46M26 165h28"
+                        />
+                        <path
+                          class="pen"
+                          pathLength="1"
+                          d="M52 111c20-5 42-5 66-1"
+                        />
+                        <text x="0" y="-14">Comments</text>
+                      </g>
+                      <g transform="matrix(.64 -.13 0 1 304 106)">
+                        <rect width="142" height="206" rx="10" />
+                        <rect x="14" y="16" width="52" height="82" rx="6" />
+                        <rect x="76" y="16" width="52" height="82" rx="6" />
+                        <rect x="14" y="108" width="52" height="82" rx="6" />
+                        <rect x="76" y="108" width="52" height="82" rx="6" />
+                        <path
+                          d="m35 48 14 9-14 9zM97 48l14 9-14 9zM35 140l14 9-14 9zM97 140l14 9-14 9z"
+                        />
+                        <path
+                          class="pen"
+                          pathLength="1"
+                          d="M72 60c0-34 10-50 32-49s32 20 31 50-10 45-32 44-31-15-31-49"
+                        />
+                        <text x="0" y="-14">Rival ads</text>
+                      </g>
+                      <g transform="translate(420 118)">
+                        <rect width="140" height="226" rx="14" class="lift" />
+                        <circle cx="70" cy="72" r="26" />
+                        <path
+                          d="M26 146c2-28 20-40 44-40s42 12 44 40zM26 170h88M26 186h70M26 202h80"
+                        />
+                        <text x="0" y="-14">Your buyer</text>
+                      </g>
+                    </svg>
+                  </div>
+                </li>
+                <li data-name="Plan the test">
+                  <div class="txt">
+                    <i class="n">2</i>
+                    <h3>Plan the test</h3>
+                    <p>
+                      I keep the rest of the ad the same and vary one detail,
+                      like the opening shot. That makes the versions easier to
+                      compare.
+                    </p>
+                  </div>
+                  <div class="viz">
+                    <svg
+                      viewBox="50 40 500 366"
+                      class="line"
+                      aria-hidden="true"
+                    >
+                      <defs>
+                        <pattern
+                          id="ht"
+                          width="8"
+                          height="8"
+                          patternUnits="userSpaceOnUse"
+                          patternTransform="rotate(45)"
+                        >
+                          <path
+                            d="M0 0V8"
+                            stroke="#4A495C"
+                            stroke-width="2.400"
+                          />
+                        </pattern>
+                        <pattern
+                          id="dt"
+                          width="9"
+                          height="9"
+                          patternUnits="userSpaceOnUse"
+                        >
+                          <circle
+                            cx="4.500"
+                            cy="4.500"
+                            r="1.900"
+                            fill="#4A495C"
+                            stroke="none"
+                          />
+                        </pattern>
+                        <g id="body">
+                          <path d="M0 84H140" />
+                          <rect x="42" y="108" width="56" height="70" rx="8" />
+                          <path d="M56 108V98h28v10M20 200h100M34 216h72" />
+                        </g>
+                      </defs>
+                      <g transform="translate(62 78)">
+                        <rect width="140" height="248" rx="18" class="lift" />
+                        <path
+                          d="M0 84V18A18 18 0 0 1 18 0H122a18 18 0 0 1 18 18V84z"
+                          fill="#4A495C"
+                        />
+                        <use href="#body" />
+                        <text x="0" y="-16">Opening A</text>
+                      </g>
+                      <g transform="translate(230 78)">
+                        <rect width="140" height="248" rx="18" class="lift" />
+                        <path
+                          d="M0 84V18A18 18 0 0 1 18 0H122a18 18 0 0 1 18 18V84z"
+                          style="fill: url(#ht)"
+                        />
+                        <use href="#body" />
+                        <text x="0" y="-16">Opening B</text>
+                      </g>
+                      <g transform="translate(398 78)">
+                        <rect width="140" height="248" rx="18" class="lift" />
+                        <path
+                          d="M0 84V18A18 18 0 0 1 18 0H122a18 18 0 0 1 18 18V84z"
+                          style="fill: url(#dt)"
+                        />
+                        <use href="#body" />
+                        <text x="0" y="-16">Opening C</text>
+                      </g>
+                      <path d="M62 344v12h476v-12M300 356v12" />
+                      <text x="300" y="392" text-anchor="middle">
+                        Everything else stays the same
+                      </text>
+                    </svg>
+                  </div>
+                </li>
+                <li data-name="Write and storyboard">
+                  <div class="txt">
+                    <i class="n">3</i>
+                    <h3>Write and storyboard</h3>
+                    <p>
+                      You see the script and every shot first. Nothing gets made
+                      until you say yes.
+                    </p>
+                  </div>
+                  <div class="viz">
+                    <div class="board">
+                      <i style="--c: 3; --r: 1"></i
+                      ><i style="--c: 2; --r: 0"></i
+                      ><i style="--c: 0; --r: 0"></i
+                      ><i style="--c: 1; --r: 0"></i
+                      ><i style="--c: 0; --r: 2"></i
+                      ><i style="--c: 1; --r: 1"></i
+                      ><i style="--c: 2; --r: 1"></i
+                      ><i style="--c: 3; --r: 2"></i
+                      ><i style="--c: 2; --r: 2"></i>
+                      <svg viewBox="0 0 300 300" aria-hidden="true">
+                        <path
+                          class="pen"
+                          pathLength="1"
+                          d="M62 158c18 22 34 44 48 70C138 160 184 98 250 52"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+                </li>
+                <li data-name="Make the ad">
+                  <div class="txt">
+                    <i class="n">4</i>
+                    <h3>Make the ad</h3>
+                    <p>
+                      AI video, voice, captions, sound and the edit, sized for
+                      Reels, Stories and the feed.
+                    </p>
+                  </div>
+                  <div class="viz">
+                    <div class="desk">
+                      <i
+                        class="shot"
+                        style="background-image: url(media/morning.jpg)"
+                        ><canvas width="432" height="768" data-cell="2"></canvas
+                      ></i>
+                      <div class="tracks">
+                        <i class="head"></i>
+                        <p>
+                          Video<b style="--a: 0; --z: 31"></b
+                          ><b style="--a: 32; --z: 58"></b
+                          ><b style="--a: 59; --z: 100"></b>
+                        </p>
+                        <p>
+                          Voice<b class="wave" style="--a: 4; --z: 52"></b
+                          ><b class="wave" style="--a: 60; --z: 92"></b>
+                        </p>
+                        <p>
+                          Captions<b style="--a: 4; --z: 18"></b
+                          ><b style="--a: 19; --z: 36"></b
+                          ><b style="--a: 37; --z: 52"></b
+                          ><b style="--a: 60; --z: 92"></b>
+                        </p>
+                        <p>
+                          Sound<b class="wave" style="--a: 0; --z: 100"></b>
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li data-name="Check it">
+                  <div class="txt">
+                    <i class="n">5</i>
+                    <h3>Check it, then read the results</h3>
+                    <p>
+                      I check every frame before you see it. Once it’s live, I
+                      read the numbers and tell you what to change next.
+                    </p>
+                  </div>
+                  <div class="viz">
+                    <div class="final">
+                      <div class="frame">
+                        <i class="cell" style="--c: 2; --r: 1"></i
+                        ><span>9:16</span><em>4:5</em>
+                      </div>
+                      <ul>
+                        <li>Matches the real product</li>
+                        <li>Claims match the product brief</li>
+                        <li>Captions are easy to read</li>
+                        <li>Speech is clear over the music</li>
+                        <li>Both sizes exported</li>
+                      </ul>
+                    </div>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </section>
+
+          <section class="ideas" aria-labelledby="ideas-h">
+            <h2 class="two" id="ideas-h">
+              What I check <span>before delivery</span>
+            </h2>
+            <div class="pair">
+              <div class="card list">
+                <label class="pick"
+                  ><span class="vh">Pick a checklist</span
+                  ><select id="pick">
+                    <option value="ad">An AI video ad</option>
+                    <option value="page">This page, live</option>
+                  </select></label
+                >
+                <ol id="runs" aria-live="off">
+                  <li data-s="ok">
+                    <span>The product matches the real one</span><i></i>
+                  </li>
+                  <li data-s="ok">
+                    <span>Hands, labels and numbers are right</span><i></i>
+                  </li>
+                  <li data-s="ok">
+                    <span>Claims match the product brief</span><i></i>
+                  </li>
+                  <li data-s="ok">
+                    <span>Captions read well on a phone</span><i></i>
+                  </li>
+                  <li data-s="ok">
+                    <span>Speech is clear over the music</span><i></i>
+                  </li>
+                </ol>
+                <p>
+                  Everything gets a checklist.
+                  <span id="runs-note">This is the one I use on an ad.</span>
+                </p>
+              </div>
+            </div>
+          </section>
+        </details>
+        <div class="tint">
+          <section class="faq" id="faq">
+            <h2 class="two">Quick answers <span>before you write</span></h2>
+            <div>
+              <details name="faq">
+                <summary>Are you available for a full-time role?</summary>
+                <div>
+                  <p>
+                    Yes. I’m based in Calamba, Philippines (UTC+8), and open to
+                    remote QA and AI video roles.
+                    <a href="mailto:pauldedumo@gmail.com"
+                      >Email me the job description</a
+                    >
+                    or
+                    <a href="media/paul-dedumo-qa-resume.pdf"
+                      >read my QA résumé (PDF)</a
+                    >.
+                  </p>
+                </div>
+              </details>
+              <details name="faq">
+                <summary>What can you test for our team?</summary>
+                <div>
+                  <p>
+                    I test web and Android apps, check REST APIs and automate
+                    regression tests. I can take a feature from the first
+                    requirements review through release and verify fixes along
+                    the way.
+                  </p>
+                </div>
+              </details>
+              <details name="faq">
+                <summary>How much does it cost?</summary>
+                <div>
+                  <p>
+                    An ad plan with hooks, angles and scripts starts at $65 on
+                    <a
+                      href="https://www.fiverr.com/s/9dNgvWE"
+                      target="_blank"
+                      rel="noopener"
+                      >Fiverr</a
+                    >. Making the video is quoted separately, because it depends
+                    on how many versions you want to test.
+                  </p>
+                </div>
+              </details>
+              <details name="faq">
+                <summary>What if the AI gets my product wrong?</summary>
+                <div>
+                  <p>
+                    I compare every shot with photos of the real thing. If a
+                    label, a button or a colour is off, that shot gets remade or
+                    fixed before you see it.
+                  </p>
+                </div>
+              </details>
+              <details name="faq">
+                <summary>What should I send you?</summary>
+                <div>
+                  <p>
+                    The product page, clear photos from a few angles, any claims
+                    you’re not allowed to make, and past ads with their results
+                    if you have them.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </section>
         </div>
-      </div>
-    </section>
-    <section class="section experience" id="experience">
-      <div class="wrap">
-        <div class="section-head experience-head">
-          <div>
-            <div class="eyebrow reveal">Experience</div>
-            <h2 class="reveal">Built through<br />real work.</h2>
+
+        <section class="brief" id="contact">
+          <div class="lead">
+            <h2 class="two">Get in touch <span>with Ryan</span></h2>
+            <a class="direct" href="mailto:pauldedumo@gmail.com"
+              >Email Ryan <span aria-hidden="true">↗</span></a
+            >
           </div>
-          <div class="experience-intro reveal">
+          <div class="write">
+            <details class="inquiry">
+              <summary>
+                Draft a project brief <span>Optional · 4 steps + review</span>
+              </summary>
+              <p>
+                Changing your selection clears project details and timing. Your
+                contact info stays.
+              </p>
+              <form
+                id="brief"
+                novalidate
+                action="mailto:pauldedumo@gmail.com"
+                method="post"
+                enctype="text/plain"
+              >
+                <fieldset>
+                  <legend>What do you need?</legend>
+                  <div class="opts">
+                    <label
+                      ><input
+                        type="radio"
+                        name="Need"
+                        required
+                        value="Discuss a QA position"
+                      /><span>Discuss a QA position</span></label
+                    ><label
+                      ><input
+                        type="radio"
+                        name="Need"
+                        required
+                        value="QA automation project"
+                      /><span>QA automation project</span></label
+                    ><label
+                      ><input
+                        type="radio"
+                        name="Need"
+                        required
+                        value="Testing for a site or app"
+                      /><span>Testing for a site or app</span></label
+                    ><label
+                      ><input
+                        type="radio"
+                        name="Need"
+                        required
+                        value="A few ads to test"
+                      /><span>A few ads to test</span></label
+                    ><label
+                      ><input
+                        type="radio"
+                        name="Need"
+                        required
+                        value="One ad"
+                      /><span>One ad</span></label
+                    ><label
+                      ><input
+                        type="radio"
+                        name="Need"
+                        required
+                        value="An ad plan and scripts"
+                      /><span>An ad plan and scripts</span></label
+                    ><label
+                      ><input
+                        type="radio"
+                        name="Need"
+                        required
+                        value="Reels for my page"
+                      /><span>Reels for my page</span></label
+                    ><label
+                      ><input
+                        type="radio"
+                        name="Need"
+                        required
+                        value="Something else"
+                      /><span>Something else</span></label
+                    >
+                  </div>
+                </fieldset>
+                <fieldset>
+                  <legend>Tell me about your request</legend>
+                  <label class="field"
+                    ><span>A short description or link</span
+                    ><textarea
+                      name="Product"
+                      maxlength="450"
+                      required
+                      rows="3"
+                    ></textarea>
+                  </label>
+                </fieldset>
+                <fieldset>
+                  <legend>When do you need it? (optional)</legend>
+                  <div class="opts">
+                    <label
+                      ><input type="radio" name="When" value="This week" /><span
+                        >This week</span
+                      ></label
+                    ><label
+                      ><input
+                        type="radio"
+                        name="When"
+                        value="This month"
+                      /><span>This month</span></label
+                    ><label
+                      ><input
+                        type="radio"
+                        name="When"
+                        value="In the next few months"
+                      /><span>In the next few months</span></label
+                    ><label
+                      ><input
+                        type="radio"
+                        name="When"
+                        value="No date yet"
+                      /><span>No date yet</span></label
+                    >
+                  </div>
+                </fieldset>
+                <fieldset>
+                  <legend>Who am I talking to?</legend>
+                  <label class="field"
+                    ><span>Your name</span
+                    ><input
+                      name="Name"
+                      enterkeyhint="next"
+                      maxlength="80"
+                      required
+                      autocomplete="name" /></label
+                  ><label class="field"
+                    ><span>Company (optional)</span
+                    ><input
+                      name="Company"
+                      enterkeyhint="done"
+                      maxlength="100"
+                      autocomplete="organization"
+                  /></label>
+                </fieldset>
+                <div class="foot">
+                  <button type="button" class="back">Back</button>
+                  <p class="count" aria-live="polite">1 of 4</p>
+                  <button type="submit" class="go next">Write the email</button>
+                </div>
+                <p class="notice" role="alert"></p>
+                <div class="review" hidden>
+                  <h3 tabindex="-1">Review your brief</h3>
+                  <label class="field"
+                    ><span>Message to Ryan</span
+                    ><textarea readonly rows="9"></textarea>
+                  </label>
+                  <div class="actions">
+                    <button type="button" class="edit" data-step="0">
+                      Edit project type</button
+                    ><button type="button" class="edit" data-step="1">
+                      Edit details</button
+                    ><button type="button" class="edit" data-step="2">
+                      Edit timing</button
+                    ><button type="button" class="edit" data-step="3">
+                      Edit contact
+                    </button>
+                  </div>
+                  <p>
+                    Open email creates a draft. Send it in your email app. If
+                    nothing opens, copy the brief and use “No email app?” below.
+                  </p>
+                  <div class="actions">
+                    <button type="button" class="copy">Copy brief</button
+                    ><a class="go mail">Open email</a>
+                  </div>
+                  <p role="status"></p>
+                </div>
+              </form>
+            </details>
+            <details class="fallback">
+              <summary>No email app?</summary>
+              <p>
+                Copy my address into webmail. If you’ve written a brief, use
+                Copy brief at review and paste it into your message.
+              </p>
+              <button class="copy-address" type="button">
+                Copy email address</button
+              ><input hidden readonly aria-label="Email address" />
+              <p role="status"></p>
+            </details>
+          </div>
+          <div class="card world">
+            <canvas
+              id="globe"
+              role="img"
+              aria-label="A globe with lines from Calamba in the Philippines to Sydney, London, New York and Los Angeles"
+            ></canvas>
             <p>
-              10+ years across enterprise web, Android, and automotive embedded
-              QA, newest role first.
+              I work from Calamba, Philippines.
+              <span>My evening is morning in New York.</span>
             </p>
-            <div class="experience-resume-links">
-              <span>Résumé:</span>
-              <a
-                download="Paul_Dedumo_QA_Resume_ATS.pdf"
-                href="assets/documents/paul-dedumo-qa-resume.pdf"
-                >QA Engineer ↓</a
-              >
-              <a
-                download="Paul_Dedumo_Sales_Research_Resume_ATS.pdf"
-                href="assets/documents/paul-dedumo-sales-research-resume.pdf"
-                >Sales Research ↓</a
-              >
-            </div>
           </div>
-        </div>
-        <div class="timeline-wrap" id="timelineWrap">
-          <div class="timeline-line"></div>
-          <div class="timeline-progress" id="timelineProgress"></div>
-          <article class="timeline-item reveal">
-            <div class="timeline-year">Jun 2024 — Jun 2026</div>
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <h3>QA Engineer</h3>
-              <div class="role">UJET · Remote · Web / Android / API</div>
-              <p>
-                Owned feature QA from planning through release readiness,
-                including BrowserStack validation, Postman API testing, JIRA
-                triage, and TypeScript automation.
-              </p>
-              <div class="timeline-tags">
-                <span>TestRail</span><span>BrowserStack</span
-                ><span>Postman</span><span>TypeScript</span><span>CI/CD</span>
-              </div>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <div class="timeline-year">2023 — Jun 2024</div>
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <h3>Firmware &amp; Embedded Engineering Specialist</h3>
-              <div class="role">
-                Accenture · Automotive QA / Embedded Systems
-              </div>
-              <p>
-                Led infotainment automation, configured remote test
-                environments, ran endurance/performance testing, and converted
-                Android VTS cases to PyTest.
-              </p>
-              <div class="timeline-tags">
-                <span>Python</span><span>PyTest</span><span>ECU-TEST</span
-                ><span>Embedded</span><span>Automotive</span>
-              </div>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <div class="timeline-year">2019 — 2023</div>
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <h3>Application Developer Senior Analyst</h3>
-              <div class="role">
-                Accenture · Quality Engineering / Test Automation
-              </div>
-              <p>
-                Automation scripting, test-environment troubleshooting,
-                model-based test design, and result analysis across enterprise
-                delivery.
-              </p>
-              <div class="timeline-tags">
-                <span>Automation</span><span>Testing</span><span>JIRA</span
-                ><span>Agile</span>
-              </div>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <div class="timeline-year">2016 — 2019</div>
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <h3>Application Developer Analyst</h3>
-              <div class="role">Accenture · Software Testing / Delivery</div>
-              <p>
-                White-box and black-box testing against client requirements,
-                custom JIRA workflows and defect management, and Jenkins and VBA
-                tooling for reporting and time tracking.
-              </p>
-              <div class="timeline-tags">
-                <span>Testing</span><span>JIRA</span><span>Jenkins</span
-                ><span>Agile</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-    <section class="contact contact-v34" id="contact">
-      <div class="wrap contact-v34-inner">
-        <div class="contact-v34-copy reveal">
-          <div class="availability-pill">
-            <span></span>
-            Open to remote opportunities
-          </div>
-          <div class="eyebrow">Let's work together</div>
-          <h2>Ready when<br />the work is.</h2>
-          <p class="contact-v34-lead">
-            Open to remote roles and projects in
-            <strong>QA &amp; Software Testing</strong>,
-            <strong>AI Video Creation</strong>, and
-            <strong>Sales Research / Lead Generation</strong>. If there’s a fit,
-            let’s talk.
-          </p>
-          <div class="contact-role-row">
-            <span>QA Engineer</span>
-            <span>AI Video Creator</span>
-            <span>Sales Research</span>
-          </div>
-          <dl class="contact-facts">
-            <div>
-              <dt>Based</dt>
-              <dd>Calamba, Philippines · UTC+8</dd>
-            </div>
-            <div>
-              <dt>Availability</dt>
-              <dd>Immediate · full-time or contract</dd>
-            </div>
-            <div>
-              <dt>Hours</dt>
-              <dd>PH day shift · full overlap with APAC/AU, EU mornings</dd>
-            </div>
-            <div>
-              <dt>Response</dt>
-              <dd>Email answered within 24 hours</dd>
-            </div>
-          </dl>
-        </div>
-        <div class="contact-v34-panel reveal">
-          <div class="contact-panel-head">
-            <div>
-              <small>Direct contact</small>
-              <h3>Start a conversation.</h3>
-            </div>
-            <div class="contact-status-dot"></div>
-          </div>
-          <a class="contact-primary" href="mailto:pauldedumo@gmail.com">
-            <div class="contact-action-icon">✉</div>
-            <div>
-              <small>Email</small>
-              <strong>pauldedumo@gmail.com</strong>
-            </div>
-            <span>→</span>
-          </a>
-          <a
-            class="contact-action"
-            href="https://www.linkedin.com/in/ryandedumo/"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <div class="contact-action-icon linkedin-contact">in</div>
-            <div>
-              <small>Professional profile</small>
-              <strong>LinkedIn</strong>
-            </div>
-            <span>↗</span>
-          </a>
-          <div class="contact-resume-block">
-            <div class="contact-resume-label">Download résumé</div>
-            <div class="contact-resume-grid">
+        </section>
+
+        <footer>
+          <p>© 2026 Paul Ryan Dedumo. Calamba, Philippines</p>
+          <ul>
+            <li>
               <a
-                download="Paul_Dedumo_QA_Resume_ATS.pdf"
-                href="assets/documents/paul-dedumo-qa-resume.pdf"
-              >
-                <span class="resume-mini-icon qa">✓</span>
-                <div>
-                  <strong>QA Engineer</strong><small>ATS résumé · PDF</small>
-                </div>
-                <b>↓</b>
-              </a>
-              <a
-                download="Paul_Dedumo_Sales_Research_Resume_ATS.pdf"
-                href="assets/documents/paul-dedumo-sales-research-resume.pdf"
-              >
-                <span class="resume-mini-icon sales">↗</span>
-                <div>
-                  <strong>Sales Research</strong><small>ATS résumé · PDF</small>
-                </div>
-                <b>↓</b>
-              </a>
-            </div>
-          </div>
-          <div class="contact-platforms">
-            <span>Also find me on</span>
-            <div>
-              <a
-                href="https://www.onlinejobs.ph/jobseekers/info/3467877"
-                rel="noopener noreferrer"
+                href="https://www.linkedin.com/in/ryandedumo/"
                 target="_blank"
-                >OnlineJobs.ph ↗</a
+                rel="noopener"
+                >LinkedIn</a
               >
-              <a
-                href="https://www.upwork.com/freelancers/~01750945be523035a0?mp_source=share"
-                rel="noopener noreferrer"
-                target="_blank"
-                >Upwork ↗</a
-              >
-              <a
-                href="https://www.fiverr.com/s/432Lz0d"
-                rel="noopener noreferrer"
-                target="_blank"
-                >Fiverr ↗</a
-              >
+            </li>
+            <li>
               <a
                 href="https://github.com/pradedumo"
-                rel="noopener noreferrer"
                 target="_blank"
-                >GitHub ↗</a
+                rel="noopener"
+                >GitHub</a
               >
-            </div>
-          </div>
-        </div>
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/@vastlumen"
+                target="_blank"
+                rel="noopener"
+                >Vast Lumen on YouTube</a
+              >
+            </li>
+            <li><a href="mailto:pauldedumo@gmail.com">Email</a></li>
+          </ul>
+        </footer>
       </div>
-    </section>
-    <footer class="footer">
-      <div class="wrap">
-        <div class="footer-logo footer-logo-image">
-          <img alt="PRD monogram logo" src="assets/images/favicon.png" />
-        </div>
-        <h3>Paul Ryan Dedumo</h3>
-        <div class="footer-nav">
-          <a href="#home">Home</a><a href="#about">About</a
-          ><a href="#work">Work</a><a href="#video">AI Video</a
-          ><a href="#testimonials">Testimonials</a
-          ><a href="#experience">Experience</a><a href="#contact">Contact</a>
-        </div>
-        <div class="socials social-platforms">
-          <a
-            aria-label="LinkedIn"
-            class="social social-circle linkedin"
-            href="https://www.linkedin.com/in/ryandedumo/"
-            rel="noopener noreferrer"
-            target="_blank"
-            title="LinkedIn"
-          >
-            <span class="linkedin-mark">in</span>
-          </a>
-          <a
-            aria-label="Email"
-            class="social social-circle mail"
-            href="mailto:pauldedumo@gmail.com"
-            title="Email"
-            >✉</a
-          >
-          <a
-            aria-label="OnlineJobs.ph"
-            class="platform-logo onlinejobs"
-            href="https://www.onlinejobs.ph/jobseekers/info/3467877"
-            rel="noopener noreferrer"
-            target="_blank"
-            title="OnlineJobs.ph"
-          >
-            <span class="oj-icon">●</span
-            ><span class="oj-word">OnlineJobs<span>.ph</span></span>
-          </a>
-          <a
-            aria-label="Upwork"
-            class="platform-logo upwork"
-            href="https://www.upwork.com/freelancers/~01750945be523035a0?mp_source=share"
-            rel="noopener noreferrer"
-            target="_blank"
-            title="Upwork"
-          >
-            <span class="upwork-word">up</span>
-          </a>
-          <a
-            aria-label="Fiverr"
-            class="platform-logo fiverr"
-            href="https://www.fiverr.com/s/432Lz0d"
-            rel="noopener noreferrer"
-            target="_blank"
-            title="Fiverr"
-          >
-            <span class="fiverr-word">fiverr<span>.</span></span>
-          </a>
-          <a
-            aria-label="GitHub"
-            class="platform-logo github"
-            href="https://github.com/pradedumo"
-            rel="noopener noreferrer"
-            target="_blank"
-            title="GitHub"
-          >
-            <span class="github-word">GitHub</span>
-          </a>
-        </div>
-        <div class="footer-qa-note">
-          <span class="footer-qa-dot"></span>
-          This site is linted, formatted, link-checked, and smoke- and
-          accessibility-tested in CI on every push.
-          <a
-            href="https://github.com/pradedumo/pradedumo.github.io"
-            rel="noopener noreferrer"
-            target="_blank"
-            >See the checks on GitHub ↗</a
+
+      <section class="close" aria-labelledby="close-h">
+        <div class="in">
+          <h2 id="close-h">Let’s talk.</h2>
+          <a class="big" href="mailto:pauldedumo@gmail.com"
+            ><i class="logo sm"><i class="mark"></i></i
+            ><span><b>Email Ryan</b></span></a
           >
         </div>
-        <div class="footer-bottom">
-          <span>© 2026 Paul Ryan Dedumo</span
-          ><span>QA Engineer · AI Video Creator · Sales Research</span
-          ><span>Open to remote opportunities</span>
-        </div>
-      </div>
-    </footer>
-    <div
-      aria-hidden="true"
-      aria-labelledby="portfolioImageTitle"
-      class="image-modal"
-      hidden
-      id="portfolioImageModal"
-      role="dialog"
-    >
-      <div class="image-modal-backdrop" data-close-image="true"></div>
-      <div class="image-modal-panel">
-        <button
-          aria-label="Close image"
-          class="image-modal-close"
-          id="portfolioImageClose"
-          type="button"
-        >
-          ✕
-        </button>
-        <div class="image-modal-head">
-          <small id="portfolioImageKicker">Spec work</small>
-          <h3 id="portfolioImageTitle">Spec creative</h3>
-        </div>
-        <img
-          alt=""
-          id="portfolioImageFrame"
-          src="assets/images/ai-gallery/ampx-before-after.jpg"
-        />
-        <p class="image-modal-brief" id="portfolioImageBrief"></p>
-      </div>
-    </div>
-    <div
-      aria-hidden="true"
-      class="portfolio-video-modal"
-      hidden
-      id="portfolioVideoModal"
-    >
-      <div class="portfolio-video-backdrop" data-close-video="true"></div>
-
-      <div
-        aria-labelledby="portfolioVideoTitle"
-        aria-modal="true"
-        class="portfolio-video-dialog"
-        role="dialog"
-      >
-        <button
-          aria-label="Close video"
-          class="portfolio-video-close"
-          id="portfolioVideoClose"
-          type="button"
-        >
-          ✕
-        </button>
-
-        <div class="portfolio-video-head">
-          <div>
-            <small>AI video / playable preview</small>
-            <h3 id="portfolioVideoTitle">Featured video</h3>
-          </div>
-
-          <a
-            class="portfolio-video-original"
-            href="#"
-            id="portfolioVideoOriginal"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            View original ↗
-          </a>
-        </div>
-
-        <div class="portfolio-video-frame-wrap">
-          <iframe
-            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-            allowfullscreen
-            id="portfolioVideoFrame"
-            loading="lazy"
-            src="about:blank"
-            title="Portfolio video"
-          ></iframe>
-        </div>
-
-        <p class="portfolio-video-help">
-          If Facebook blocks the embed in your browser, use the original link.
-        </p>
-      </div>
-    </div>
-    <div aria-hidden="true" class="qa-case-modal" hidden id="qaCaseModal">
-      <div class="qa-case-modal-backdrop" data-close-qa-case="true"></div>
-
-      <div
-        aria-labelledby="qaCaseModalTitle"
-        aria-modal="true"
-        class="qa-case-modal-dialog"
-        role="dialog"
-      >
-        <button
-          aria-label="Close case study"
-          class="qa-case-modal-close"
-          id="qaCaseModalClose"
-          type="button"
-        >
-          ✕
-        </button>
-
-        <div class="qa-case-modal-head">
-          <small>Full case study</small>
-          <h3 id="qaCaseModalTitle">QA case study</h3>
-        </div>
-
-        <div class="qa-case-modal-body" id="qaCaseModalBody"></div>
-      </div>
-    </div>
-    <script src="js/main.js"></script>
-    <script src="js/resume-download.js"></script>
-    <script src="js/testimonials.js"></script>
-    <script src="js/dialog-focus.js"></script>
-    <script src="js/video-modal.js"></script>
-    <script src="js/qa-case-modal.js"></script>
-    <script src="js/qa-carousel.js"></script>
-    <script src="js/ai-gallery.js"></script>
+      </section>
+    </main>
+    <script src="walls.js"></script>
+    <script src="page.js"></script>
   </body>
 </html>

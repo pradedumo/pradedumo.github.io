@@ -5,9 +5,13 @@ on:
     branches: [main]
     paths:
       - "index.html"
-      - "css/**"
-      - "js/**"
-      - "assets/**"
+      - "*.css"
+      - "*.js"
+      - "qa/**"
+      - "creative/**"
+      - "media/**"
+      - "automation-report/**"
+      - "*.zip"
       - "tests/**"
       - "playwright.config.js"
       - "package.json"
@@ -16,9 +20,13 @@ on:
   pull_request:
     paths:
       - "index.html"
-      - "css/**"
-      - "js/**"
-      - "assets/**"
+      - "*.css"
+      - "*.js"
+      - "qa/**"
+      - "creative/**"
+      - "media/**"
+      - "automation-report/**"
+      - "*.zip"
       - "tests/**"
       - "playwright.config.js"
       - "package.json"
@@ -43,8 +51,8 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Install Playwright Chromium
-        run: npx playwright install --with-deps chromium
+      - name: Install test browsers
+        run: npx playwright install --with-deps chromium firefox webkit
 
       - name: Run tests (desktop + mobile)
         run: npm test
