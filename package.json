@@ -12,6 +12,7 @@
     "@axe-core/playwright": "^4.13.0",
     "@playwright/test": "^1.63.0",
     "htmlhint": "1.1.4",
-    "prettier": "3.3.3"
+    "prettier": "3.3.3",
+    "vnu-jar": "26.12.22"
   }
 }

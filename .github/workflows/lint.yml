@@ -4,7 +4,11 @@ on:
   push:
     branches: [main]
     paths:
-      - "index.html"
+      - "**/*.html"
+      - "*.css"
+      - "*.js"
+      - "media/**"
+      - ".github/workflows/lint.yml"
       - "css/**"
       - "js/**"
       - ".htmlhintrc"
@@ -13,7 +17,11 @@ on:
       - "package-lock.json"
   pull_request:
     paths:
-      - "index.html"
+      - "**/*.html"
+      - "*.css"
+      - "*.js"
+      - "media/**"
+      - ".github/workflows/lint.yml"
       - "css/**"
       - "js/**"
       - ".htmlhintrc"

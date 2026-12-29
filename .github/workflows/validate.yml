@@ -4,13 +4,21 @@ on:
   push:
     branches: [main]
     paths:
-      - "index.html"
+      - "**/*.html"
+      - "*.css"
+      - "*.js"
+      - "media/**"
+      - ".github/workflows/validate.yml"
       - "css/**"
       - "js/**"
       - "assets/**"
   pull_request:
     paths:
-      - "index.html"
+      - "**/*.html"
+      - "*.css"
+      - "*.js"
+      - "media/**"
+      - ".github/workflows/validate.yml"
       - "css/**"
       - "js/**"
       - "assets/**"
@@ -23,10 +31,17 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: W3C HTML validation
-        uses: Cyb3r-Jak3/html5validator-action@v7.2.0
+      - uses: actions/setup-node@v4
         with:
-          root: .
+          node-version: "22"
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - run: npm ci --ignore-scripts
+      - name: Validate all tracked HTML with the pinned Nu checker
+        run: git ls-files -z '*.html' | xargs -0 java -jar node_modules/vnu-jar/build/dist/vnu.jar --errors-only
 
   link-check:
     runs-on: ubuntu-latest
@@ -50,5 +65,5 @@ jobs:
             --exclude "upwork\.com"
             --exclude "chatgpt\.com/plugins/"
             --remap "https://pradedumo.github.io file://${{ github.workspace }}"
-            index.html
+            index.html qa/index.html creative/index.html
           fail: true
