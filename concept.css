@@ -1,0 +1,284 @@
+.hero {
+  padding: 56px 18px 38px;
+}
+.hero .in {
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.identity {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 13px;
+}
+.hero .identity .logo {
+  display: grid;
+  margin: 0;
+  width: 52px;
+  height: 52px;
+}
+.hero .name {
+  font-weight: 600;
+  color: var(--dark);
+  font-size: 19px;
+  line-height: 1.3;
+  letter-spacing: -0.04em;
+}
+.role {
+  font-size: 15px;
+  color: var(--soft);
+  line-height: 1.35;
+}
+.hero .open {
+  margin: 16px 0 0;
+  font-size: 12px;
+  height: 28px;
+  padding: 0 12px;
+  gap: 8px;
+}
+.hero .open i {
+  width: 7px;
+  height: 7px;
+}
+.hero h1 {
+  font-size: clamp(32px, min(3.95vw, 7.4vh), 84px);
+  font-weight: 450;
+  letter-spacing: -0.056em;
+  line-height: 1.1;
+  margin: 22px 0 0;
+  word-spacing: 0;
+}
+.hero h1 em {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--dark);
+}
+.hero strong {
+  position: relative;
+  font-weight: inherit;
+}
+.hero strong svg {
+  position: absolute;
+  top: 87%;
+  height: 0.26em;
+  left: 0;
+  width: 100%;
+  overflow: visible;
+  stroke: #2ba878;
+  stroke-width: 4;
+  fill: none;
+  stroke-linecap: round;
+}
+.hero .since {
+  max-width: min(51vw, 48ch);
+  font-size: clamp(17px, 1.38vw, 21px);
+  margin: 22px auto 0;
+  line-height: 1.42;
+}
+.hero .row {
+  margin: 24px 0 0;
+}
+.audit {
+  width: min(340px, 45vw);
+  margin: clamp(30px, 5svh, 60px) auto 0;
+  --at: 0%;
+  --tilt: 8deg;
+  --state: #a73824;
+}
+.audit figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font:
+    500 12px/1.4 "DM Mono",
+    monospace;
+  color: var(--soft);
+}
+.audit b {
+  font-weight: 500;
+  color: var(--state);
+}
+.audit b:before {
+  content: "× ";
+  font-weight: bold;
+}
+.audit.pass {
+  --state: #126649;
+}
+.audit.pass b:before {
+  content: "✓ ";
+}
+.audit .trace {
+  position: relative;
+  height: 50px;
+  margin-top: 3px;
+}
+.waveform {
+  width: 100%;
+  height: 100%;
+  display: block;
+  stroke-width: 2.25;
+  stroke-linecap: round;
+  fill: none;
+}
+.trace input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+.trace:focus-within {
+  outline: 2px solid #5268ac;
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+.probe {
+  position: absolute;
+  top: -2px;
+  bottom: 0;
+  width: 2px;
+  background: var(--dark);
+  left: var(--at);
+  transform: translateX(-50%) rotate(var(--tilt));
+  border-radius: 1px;
+  box-shadow: 0 0 0 1px white;
+}
+.probe span {
+  position: absolute;
+  width: 21px;
+  height: 21px;
+  background: linear-gradient(130deg, #fefefe, #a1a2b0 40%, #eee 68%, #aaa);
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  box-shadow:
+    0 2px 5px #19191f33,
+    inset 0 0 0 1px #35354633;
+}
+.probe span:after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  background: var(--dark);
+  border: 4px solid var(--dark);
+  box-shadow: inset 0 0 0 4px white;
+}
+#compare-help {
+  font-size: 13px;
+  margin-top: 9px;
+  color: var(--soft);
+}
+@media (max-aspect-ratio: 4/5) {
+  .hero {
+    padding: 60px 17px 46px;
+  }
+  .hero h1 {
+    font-size: clamp(31px, min(9.6vw, 5.4svh), 66px);
+    line-height: 1.06;
+    margin-top: 16px;
+  }
+  .hero h1 em {
+    display: block;
+  }
+  .hero h1 span + span {
+    margin-top: 0.18em;
+  }
+  .hero .since {
+    max-width: 35ch;
+    font-size: 16px;
+    margin-top: 17px;
+  }
+  .hero .open {
+    margin-top: 10px;
+  }
+  .hero .row {
+    margin-top: 17px;
+  }
+  .audit {
+    width: min(78vw, 330px);
+    margin-top: 22px;
+  }
+  .hero .identity .logo {
+    width: 44px;
+    height: 44px;
+  }
+  .hero .name {
+    font-size: 17px;
+  }
+  .role {
+    font-size: 14px;
+  }
+  .audit .trace {
+    height: 43px;
+  }
+  #compare-help {
+    font-size: 12px;
+  }
+}
+@media (max-height: 695px) {
+  .hero .open {
+    display: none;
+  }
+  .hero .since {
+    margin-top: 14px;
+    font-size: 16px;
+  }
+  .hero .row,
+  .hero h1 {
+    margin-top: 14px;
+  }
+  .audit {
+    margin-top: 16px;
+  }
+  .audit .trace {
+    height: 41px;
+  }
+}
+@media (orientation: landscape) and (max-height: 530px) {
+  .hero {
+    padding: 10px;
+  }
+  .hero h1 {
+    font-size: min(4.1vw, 7.7vh);
+    margin-top: 8px;
+  }
+  .hero .identity .logo {
+    width: 36px;
+    height: 36px;
+  }
+  .hero .name {
+    font-size: 16px;
+  }
+  .role {
+    font-size: 13px;
+  }
+  .hero .since {
+    max-width: 54vw;
+    margin: 9px auto 0;
+    font-size: 14px;
+  }
+  .hero .row {
+    margin-top: 9px;
+  }
+  .audit {
+    margin-top: 9px;
+    width: 36vw;
+  }
+  #compare-help {
+    display: none;
+  }
+}
+@media (max-width: 360px) and (max-height: 600px) {
+  .hero {
+    padding: 52px 12px 12px;
+  }
+}
