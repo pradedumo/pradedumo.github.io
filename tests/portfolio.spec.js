@@ -386,16 +386,37 @@ test("Brief advances on choices and supports Back and reselect", async ({
   page,
 }) => {
   await page.goto("/#project-brief");
+  // Wait for the incoming panel and mobile scroll before the next touch.
+  const step = async (n) => {
+    const panel = page.locator('#brief[data-step="' + n + '"] fieldset.now');
+    await expect(panel).toBeVisible();
+    await panel.evaluate(async (el) => {
+      el.scrollIntoView({ behavior: "instant", block: "center" });
+      await Promise.allSettled(
+        el
+          .getAnimations({ subtree: true })
+          .filter((a) => a.effect.getTiming().iterations !== Infinity)
+          .map((a) => a.finished),
+      );
+    });
+  };
+  const press = (target) =>
+    test.info().project.use.hasTouch ? target.tap() : target.click();
+  await step(1);
   const next = page.locator("#brief .next"),
     back = page.locator("#brief .back"),
     need = page.locator("[name=Need]").first();
   await expect(next).toBeHidden();
-  await need.click();
+  await press(need);
   await expect(page.locator("#brief .count")).toHaveText("2 of 4");
-  await back.click();
-  await need.click();
+  await step(2);
+  await press(back);
+  await step(1);
+  await press(need);
+  await step(2);
   await expect(next).toHaveText("Skip");
-  await page.locator("[name=When]").first().click();
+  await press(page.locator("[name=When]").first());
+  await step(3);
   await page.fill("[name=Product]", "Job description");
   await next.click();
   await expect(page.locator("#brief .count")).toHaveText("4 of 4");
